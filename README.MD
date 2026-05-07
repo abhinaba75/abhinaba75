@@ -11,8 +11,8 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=abhinaba75&color=FF5500&style=flat-square&label=Profile+Views" />
   &nbsp;
-  <a href="https://paytoitsabhinaba.in">
-          <img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/abhinaba75/abhinaba75/main/data/metrics.json&query=$.payto_views&label=paytoitsabhinaba.in&suffix=%2B+views&color=FF5500&style=flat-square&logo=firefox&logoColor=white" alt="paytoabhinaba views"/>
+  <a href="https://pay.itsabhinaba.in">
+          <img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/abhinaba75/abhinaba75/main/data/metrics.json&query=$.payto_views&label=pay.itsabhinaba.in&suffix=%2B+views&color=FF5500&style=flat-square&logo=firefox&logoColor=white" alt="paytoabhinaba views"/>
   </a>
   &nbsp;
   <a href="https://itsabhinaba.in">
@@ -82,13 +82,13 @@ abhinaba = {
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
-**Blockchain & Payments**
+**Blockchain & Payments Integrations**
 
 ![Web3](https://img.shields.io/badge/Web3-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
 ![NOWPayments](https://img.shields.io/badge/NOWPayments-00C26F?style=for-the-badge&logo=bitcoin&logoColor=white)
 ![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=3395FF)
-
+![PayPal](https://img.shields.io/badge/PayPal-FFFFFF?style=for-the-badge&logo=paypal&logoColor=white)
 ---
 
 ## 🚀 What I’m Building

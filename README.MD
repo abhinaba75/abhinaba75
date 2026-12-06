@@ -15,8 +15,6 @@ The other half of the work is writing. In 2026 I was named one of the **Super 10
 - **Currently** — shipping three products in public, learning how agents actually fail, writing at 3AM.
 - **Open to** — open source, hard backend problems, and people who argue about the last 10%.
 
-<img src="assets/ruler.svg" alt="" />
-
 ## Selected work
 
 Three builds that show how I think. Every one is open source or live.
@@ -63,8 +61,6 @@ Everything else — forks, experiments, and the work that stays private — is o
   <a href="https://email.itsabhinaba.in"><code>email.itsabhinaba.in</code></a> &nbsp;·&nbsp;
   <a href="https://itsabhinaba.in"><code>itsabhinaba.in</code></a>
 </p>
-
-<img src="assets/ruler.svg" alt="" />
 
 ## The toolkit
 

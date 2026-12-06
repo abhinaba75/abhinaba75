@@ -405,37 +405,6 @@ function ticker() {
   );
 }
 
-/* --------------------------------------------------------------------- ruler */
-
-function ruler() {
-  const ticks = Array.from({ length: 17 }, (_, i) => {
-    const x = 64 + i * 92;
-    return `<line x1="${x}" y1="13" x2="${x}" y2="21" stroke="#8B98AC" stroke-opacity="0.26" stroke-width="1.5"/>`;
-  }).join("");
-
-  write(
-    "ruler.svg",
-    K.sheet({
-      width: W,
-      height: 32,
-      title: "Section rule",
-      desc: "A hairline with a pulse of ember light travelling along it.",
-      defs: `
-        <linearGradient id="spark" x1="0" y1="0" x2="1" y2="0">
-          ${K.stop(C.ember, 0, "0")}
-          ${K.stop(C.ember, 0.9, "0.5")}
-          ${K.stop(C.ember, 0, "1")}
-        </linearGradient>`,
-      css: `.spark { animation: travel 7.5s cubic-bezier(.55,0,.45,1) infinite; }
-            @keyframes travel { 0% { transform: translateX(-260px); } 70%, 100% { transform: translateX(1600px); } }`,
-      body: `<g>${ticks}</g>
-        <line x1="0" y1="15" x2="${W}" y2="15" stroke="#7C8AA0" stroke-opacity="0.48" stroke-width="2"/>
-        <rect x="0" y="13.5" width="260" height="3" fill="url(#spark)" class="spark"/>
-        ${diamond(30, 15, 4, C.ember, 0.8)}`,
-    }),
-  );
-}
-
 /* --------------------------------------------------------------- project card */
 
 function workArt(which) {
@@ -995,7 +964,6 @@ mkdirSync(OUT, { recursive: true });
 console.log("writing assets/");
 hero();
 ticker();
-ruler();
 workCard({
   index: 1,
   tag: "OPEN SOURCE / MIT",

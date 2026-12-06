@@ -25,7 +25,7 @@ const C = {
   text: "#F4F7FB",
   soft: "#C6D1E0",
   muted: "#8B98AC",
-  dim: "#5B6678",
+  dim: "#74818F",
   ember: "#FF5A1F",
   ember2: "#FF8A4C",
   gold: "#FFC46B",
@@ -37,9 +37,7 @@ const C = {
 const F = {
   display: "display",
   serif: "serif",
-  serifRoman: "serifRoman",
   mono: "mono",
-  monoMed: "monoMedium",
 };
 
 /* ------------------------------------------------------------------- helpers */
@@ -150,9 +148,9 @@ function hero() {
       ${K.stop("#040609", 1, "1")}
     </linearGradient>
     <radialGradient id="glowWarm">
-      ${K.stop("#FF5A1F", 0.46, "0")}
-      ${K.stop("#FF5A1F", 0.16, "0.42")}
-      ${K.stop("#FF5A1F", 0, "0.78")}
+      ${K.stop(C.ember, 0.46, "0")}
+      ${K.stop(C.ember, 0.16, "0.42")}
+      ${K.stop(C.ember, 0, "0.78")}
     </radialGradient>
     <radialGradient id="glowViolet">
       ${K.stop("#7B61FF", 0.30, "0")}
@@ -167,7 +165,7 @@ function hero() {
       ${K.stop("#FFFFFF", 1, "0")}
       ${K.stop("#FFEDE0", 1, "0.38")}
       ${K.stop("#FFB587", 1, "0.72")}
-      ${K.stop("#FF5A1F", 1, "1")}
+      ${K.stop(C.ember, 1, "1")}
     </linearGradient>
     <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
       ${K.stop("#FFFFFF", 0, "0")}
@@ -175,14 +173,14 @@ function hero() {
       ${K.stop("#FFFFFF", 0, "1")}
     </linearGradient>
     <linearGradient id="frameEdge" x1="0" y1="0" x2="1" y2="1">
-      ${K.stop("#FF5A1F", 0.55, "0")}
+      ${K.stop(C.ember, 0.55, "0")}
       ${K.stop("#7B61FF", 0.16, "0.45")}
-      ${K.stop("#FF5A1F", 0.05, "1")}
+      ${K.stop(C.ember, 0.05, "1")}
     </linearGradient>
     <radialGradient id="orbCore">
-      ${K.stop("#FF5A1F", 0.26, "0")}
-      ${K.stop("#FF5A1F", 0.06, "0.6")}
-      ${K.stop("#FF5A1F", 0, "1")}
+      ${K.stop(C.ember, 0.26, "0")}
+      ${K.stop(C.ember, 0.06, "0.6")}
+      ${K.stop(C.ember, 0, "1")}
     </radialGradient>
     <linearGradient id="fadeMaskY" x1="0" y1="0" x2="0" y2="1">
       ${K.stop("#FFFFFF", 0.08, "0")}
@@ -263,7 +261,7 @@ function hero() {
       <rect x="84" y="72" width="76" height="76" rx="22" fill="${C.ember}" fill-opacity="0.10" stroke="${C.ember}" stroke-opacity="0.34" stroke-width="1.5"/>
       ${K.centredText(F.display, "AD", { x: 122, cy: 110, size: 34, tracking: 1, fill: C.text }).markup}
       ${K.text(F.mono, "@ABHINABA75", { x: 184, y: 106, size: 24, tracking: 5, fill: C.text }).markup}
-      ${K.text(F.mono, "WRITER / DEVELOPER / OPERATOR", { x: 184, y: 138, size: 18, tracking: 3.8, fill: C.dim }).markup}
+      ${K.text(F.mono, "WRITER / DEVELOPER / OPERATOR", { x: 184, y: 139, size: 20, tracking: 3.4, fill: C.dim }).markup}
       ${pill}
       ${K.text(F.mono, "ASANSOL / INDIA / UTC+5:30", { x: 1516, y: 154, size: 20, tracking: 3, fill: C.dim, anchor: "end" }).markup}
     </g>
@@ -382,7 +380,7 @@ function ticker() {
       defs: `
         <linearGradient id="band" x1="0" y1="0" x2="1" y2="0.4">
           ${K.stop("#FF6A24", 1, "0")}
-          ${K.stop("#FF5A1F", 1, "0.5")}
+          ${K.stop(C.ember, 1, "0.5")}
           ${K.stop("#FF8A4C", 1, "1")}
         </linearGradient>
         <linearGradient id="edgeFadeGrad" x1="0" y1="0" x2="1" y2="0">
@@ -424,9 +422,9 @@ function ruler() {
       desc: "A hairline with a pulse of ember light travelling along it.",
       defs: `
         <linearGradient id="spark" x1="0" y1="0" x2="1" y2="0">
-          ${K.stop("#FF5A1F", 0, "0")}
-          ${K.stop("#FF5A1F", 0.9, "0.5")}
-          ${K.stop("#FF5A1F", 0, "1")}
+          ${K.stop(C.ember, 0, "0")}
+          ${K.stop(C.ember, 0.9, "0.5")}
+          ${K.stop(C.ember, 0, "1")}
         </linearGradient>`,
       css: `.spark { animation: travel 7.5s cubic-bezier(.55,0,.45,1) infinite; }
             @keyframes travel { 0% { transform: translateX(-260px); } 70%, 100% { transform: translateX(1600px); } }`,
@@ -556,11 +554,11 @@ function workArt(which) {
     <g>
       <line x1="12" y1="41" x2="12" y2="229" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
       ${rows}
-      <g style="transform-box: view-box; transform-origin: 436px 152px;" class="arcSpin">
-        <circle cx="436" cy="152" r="46" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="6"/>
-        <circle cx="436" cy="152" r="46" pathLength="100" stroke="${C.ember}" stroke-width="6" stroke-linecap="round" stroke-dasharray="68 32" transform="rotate(-90 436 152)"/>
+      <g style="transform-box: view-box; transform-origin: 436px 150px;" class="arcSpin">
+        <circle cx="436" cy="150" r="44" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="6"/>
+        <circle cx="436" cy="150" r="44" pathLength="100" stroke="${C.ember}" stroke-width="6" stroke-linecap="round" stroke-dasharray="68 32" transform="rotate(-90 436 150)"/>
       </g>
-              ${K.centredText(F.display, "68%", { x: 436, cy: 152, size: 26, tracking: 1, fill: C.text, anchor: "middle" }).markup}
+              ${K.centredText(F.display, "68%", { x: 436, cy: 150, size: 23, tracking: 0.5, fill: C.text, anchor: "middle" }).markup}
 
     </g>`;
 }
@@ -575,18 +573,18 @@ function workCard({ index, tag, title, pitch, chips, link, art }) {
     fill: C.dim,
   });
 
-  const titleSize = fit(F.display, title, 880, 66, 0);
-  const pitchSize = fit(F.serif, pitch, 860, 36);
+  const titleSize = fit(F.display, title, 880, 72, 0);
+  const pitchSize = fit(F.serif, pitch, 860, 40);
   let cx = 76;
   let chipMarkup = "";
   for (const chipText of chips) {
-    const chip = K.chip(chipText, cx, 300, { height: 44, size: 20, padX: 18 });
+    const chip = K.chip(chipText, cx, 300, { height: 46, size: 22, padX: 20 });
     chipMarkup += chip.markup;
     cx += chip.width + 12;
   }
   if (cx > 990) throw new Error(`card ${index} chips overflow: ${cx}`);
 
-  const linkText = K.text(F.mono, link, { x: 76, y: 372, size: 20, tracking: 2.6, fill: C.ember2 });
+  const linkText = K.text(F.mono, link, { x: 76, y: 373, size: 21, tracking: 2.6, fill: C.ember2 });
   const viewText = K.text(F.mono, "VIEW REPOSITORY", {
     x: 1502,
     y: 372,
@@ -602,18 +600,18 @@ function workCard({ index, tag, title, pitch, chips, link, art }) {
       ${K.stop("#070A11", 1, "1")}
     </linearGradient>
     <linearGradient id="cardEdge" x1="0" y1="0" x2="1" y2="0.6">
-      ${K.stop("#FF5A1F", 0.55, "0")}
+      ${K.stop(C.ember, 0.55, "0")}
       ${K.stop("#7B61FF", 0.18, "0.52")}
-      ${K.stop("#FF5A1F", 0.10, "1")}
+      ${K.stop(C.ember, 0.10, "1")}
     </linearGradient>
     <radialGradient id="cardGlow">
-      ${K.stop("#FF5A1F", 0.16, "0")}
-      ${K.stop("#FF5A1F", 0, "0.7")}
+      ${K.stop(C.ember, 0.16, "0")}
+      ${K.stop(C.ember, 0, "0.7")}
     </radialGradient>
     <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
-      ${K.stop("#FF5A1F", 0, "0")}
+      ${K.stop(C.ember, 0, "0")}
       ${K.stop("#FF7A38", 0.16, "0.5")}
-      ${K.stop("#FF5A1F", 0, "1")}
+      ${K.stop(C.ember, 0, "1")}
     </linearGradient>
     <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
       <circle cx="1.6" cy="1.6" r="1.6" fill="#9FB2CC" fill-opacity="0.16"/>
@@ -625,14 +623,12 @@ function workCard({ index, tag, title, pitch, chips, link, art }) {
     .scanRing { animation: spin 24s linear infinite; }
     .pulseLine { animation: pulseLine 3.4s linear infinite; }
     .hex { animation: hexPulse 4.2s ease-in-out infinite; }
-    .meterWide { animation: meter 5s ease-in-out infinite; }
     .tick { animation: tick 3.2s ease-in-out infinite; }
     .arcSpin { animation: spin 40s linear infinite; }
     @keyframes beam { from { transform: translateY(0); } to { transform: translateY(252px); } }
     @keyframes spin { to { transform: rotate(360deg); } }
     @keyframes pulseLine { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -100; } }
     @keyframes hexPulse { 0%,100% { opacity: 0.65; } 50% { opacity: 1; } }
-    @keyframes meter { 0%,100% { width: 96px; } 50% { width: 126px; } }
     @keyframes tick { 0%,100% { opacity: 0.25; } 50% { opacity: 1; } }`;
 
   write(
@@ -669,17 +665,17 @@ function workCard({ index, tag, title, pitch, chips, link, art }) {
 
 function liveRow() {
   const cols = [
-    { n: "01", name: "PAY", tag: "PAYMENTS / CRYPTO + FIAT", url: "pay.itsabhinaba.in", x: 76 },
-    { n: "02", name: "MAIL", tag: "AI EMAIL STUDIO", url: "email.itsabhinaba.in", x: 596 },
+    { n: "01", name: "PAY", tag: "INVOICE PORTAL", url: "pay.itsabhinaba.in", x: 76 },
+    { n: "02", name: "MAIL", tag: "CLOUDFLARE MAIL", url: "email.itsabhinaba.in", x: 596 },
     { n: "03", name: "SITE", tag: "WRITER'S HOME", url: "itsabhinaba.in", x: 1116 },
   ];
 
   const col = cols
     .map(
       (c, i) => `<g>
-        <line x1="${c.x}" y1="118" x2="${c.x + 420}" y2="118" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"/>
-        <circle cx="${c.x + 6}" cy="112" r="4" fill="${C.mint}" class="liveDot" style="animation-delay:-${i * 0.5}s"/>
-        ${K.text(F.mono, `${c.n} / ${c.tag}`, { x: c.x + 22, y: 118, size: 19, tracking: 3.4, fill: C.dim }).markup}
+        <line x1="${c.x}" y1="88" x2="${c.x + 420}" y2="88" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+        <circle cx="${c.x + 6}" cy="111" r="4" fill="${C.mint}" class="liveDot" style="animation-delay:-${i * 0.5}s"/>
+        ${K.text(F.mono, `${c.n} / ${c.tag}`, { x: c.x + 22, y: 118, size: 20, tracking: 3.2, fill: C.dim }).markup}
         ${K.text(F.display, c.name, { x: c.x, y: 208, size: 62, tracking: 1, fill: C.text }).markup}
         ${K.text(F.mono, c.url, { x: c.x, y: 252, size: 21, tracking: 2.2, fill: C.ember2 }).markup}
         <rect x="${c.x}" y="276" width="96" height="26" rx="13" fill="${C.mint}" fill-opacity="0.08" stroke="${C.mint}" stroke-opacity="0.28" stroke-width="1.2"/>
@@ -703,7 +699,7 @@ function liveRow() {
         </linearGradient>
         <linearGradient id="liveEdge" x1="0" y1="0" x2="1" y2="1">
           ${K.stop("#54E6C0", 0.30, "0")}
-          ${K.stop("#FF5A1F", 0.28, "0.55")}
+          ${K.stop(C.ember, 0.28, "0.55")}
           ${K.stop("#54E6C0", 0.06, "1")}
         </linearGradient>
         <radialGradient id="liveGlow">
@@ -773,8 +769,8 @@ function toolkit() {
     return `<line x1="${K.n(cx + Math.cos(a) * r1)}" y1="${K.n(cy + Math.sin(a) * r1)}" x2="${K.n(
       cx + Math.cos(a) * 208,
     )}" y2="${K.n(cy + Math.sin(a) * 208)}" stroke="#9FB2CC" stroke-opacity="${
-      long ? 0.35 : 0.15
-    }" stroke-width="1.5" stroke-linecap="round"/>`;
+      long ? 0.5 : 0.25
+    }" stroke-width="2" stroke-linecap="round"/>`;
   }).join("");
 
   write(
@@ -790,19 +786,19 @@ function toolkit() {
           ${K.stop("#06090F", 1, "1")}
         </linearGradient>
         <linearGradient id="tkEdge" x1="0" y1="0" x2="1" y2="1">
-          ${K.stop("#FF5A1F", 0.42, "0")}
+          ${K.stop(C.ember, 0.42, "0")}
           ${K.stop("#7B61FF", 0.16, "0.5")}
-          ${K.stop("#FF5A1F", 0.07, "1")}
+          ${K.stop(C.ember, 0.07, "1")}
         </linearGradient>
         <radialGradient id="tkGlow">
-          ${K.stop("#FF5A1F", 0.22, "0")}
+          ${K.stop(C.ember, 0.22, "0")}
           ${K.stop("#7B61FF", 0.10, "0.45")}
           ${K.stop("#7B61FF", 0, "0.78")}
         </radialGradient>
         <radialGradient id="tkCore">
-          ${K.stop("#FF5A1F", 0.30, "0")}
-          ${K.stop("#FF5A1F", 0.06, "0.62")}
-          ${K.stop("#FF5A1F", 0, "1")}
+          ${K.stop(C.ember, 0.30, "0")}
+          ${K.stop(C.ember, 0.06, "0.62")}
+          ${K.stop(C.ember, 0, "1")}
         </radialGradient>`,
       css: `
         .tk0 { animation: spin 88s linear infinite; }
@@ -828,13 +824,13 @@ function toolkit() {
 
         ${ticks}
         <g class="tk0" style="transform-box: view-box; transform-origin: ${cx}px ${cy}px;">
-          <circle cx="${cx}" cy="${cy}" r="78" stroke="#A9BCD6" stroke-opacity="0.30" stroke-width="1.5" stroke-dasharray="2 8"/>
+          <circle cx="${cx}" cy="${cy}" r="78" stroke="#A9BCD6" stroke-opacity="0.45" stroke-width="2.5" stroke-dasharray="2 8"/>
         </g>
         <g class="tk1" style="transform-box: view-box; transform-origin: ${cx}px ${cy}px;">
-          <circle cx="${cx}" cy="${cy}" r="130" stroke="${C.ember}" stroke-opacity="0.40" stroke-width="1.5" stroke-dasharray="34 26"/>
+          <circle cx="${cx}" cy="${cy}" r="130" stroke="${C.ember}" stroke-opacity="0.55" stroke-width="2.5" stroke-dasharray="34 26"/>
         </g>
         <g class="tk2" style="transform-box: view-box; transform-origin: ${cx}px ${cy}px;">
-          <circle cx="${cx}" cy="${cy}" r="182" stroke="#A9BCD6" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="2 10"/>
+          <circle cx="${cx}" cy="${cy}" r="182" stroke="#A9BCD6" stroke-opacity="0.32" stroke-width="2.5" stroke-dasharray="2 10"/>
         </g>
         <g class="tkSatA" style="transform-box: view-box; transform-origin: ${cx}px ${cy}px;">
           <circle cx="${cx}" cy="${cy - 182}" r="4.5" fill="${C.ember}"/>
@@ -879,15 +875,15 @@ function quote() {
           ${K.stop("#06080D", 1, "1")}
         </linearGradient>
         <radialGradient id="quoteGlow">
-          ${K.stop("#FF5A1F", 0.20, "0")}
-          ${K.stop("#FF5A1F", 0, "0.72")}
+          ${K.stop(C.ember, 0.20, "0")}
+          ${K.stop(C.ember, 0, "0.72")}
         </radialGradient>
         <linearGradient id="quoteEdge" x1="0" y1="0" x2="1" y2="1">
           ${K.stop("#FFC46B", 0.30, "0")}
-          ${K.stop("#FF5A1F", 0.10, "1")}
+          ${K.stop(C.ember, 0.10, "1")}
         </linearGradient>
         <linearGradient id="lineDraw" x1="0" y1="0" x2="1" y2="0">
-          ${K.stop("#FF5A1F", 1, "0")}
+          ${K.stop(C.ember, 1, "0")}
           ${K.stop("#FFC46B", 1, "1")}
         </linearGradient>`,
       css: `
@@ -961,20 +957,18 @@ function footer() {
           ${K.stop("#04060A", 1, "1")}
         </linearGradient>
         <radialGradient id="footGlow">
-          ${K.stop("#FF5A1F", 0.34, "0")}
-          ${K.stop("#FF5A1F", 0.08, "0.45")}
-          ${K.stop("#FF5A1F", 0, "0.78")}
+          ${K.stop(C.ember, 0.34, "0")}
+          ${K.stop(C.ember, 0.08, "0.45")}
+          ${K.stop(C.ember, 0, "0.78")}
         </radialGradient>
         <linearGradient id="footEdge" x1="0" y1="0" x2="1" y2="1">
-          ${K.stop("#FF5A1F", 0.5, "0")}
+          ${K.stop(C.ember, 0.5, "0")}
           ${K.stop("#7B61FF", 0.14, "0.55")}
-          ${K.stop("#FF5A1F", 0.08, "1")}
+          ${K.stop(C.ember, 0.08, "1")}
         </linearGradient>`,
       css: `
         .bar { animation: bar 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-        .caret { animation: caret 1.1s steps(1,end) infinite; }
-        @keyframes bar { 0%,100% { transform: scaleY(0.42); } 50% { transform: scaleY(1); } }
-        @keyframes caret { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }`,
+        @keyframes bar { 0%,100% { transform: scaleY(0.42); } 50% { transform: scaleY(1); } }`,
       body: `
         <rect width="${W}" height="440" rx="32" fill="url(#footBg)"/>
         <ellipse cx="800" cy="470" rx="820" ry="260" fill="url(#footGlow)"/>
@@ -989,8 +983,8 @@ function footer() {
         ${K.text(F.mono, "AVAILABLE FOR COLLABORATION", { x: 1200, y: 344, size: 18, tracking: 4, fill: C.muted, anchor: "middle" }).markup}
 
         <line x1="84" y1="368" x2="1516" y2="368" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
-        ${K.text(F.mono, "E075 / ASANSOL, INDIA / 2026", { x: 84, y: 406, size: 19, tracking: 3.4, fill: C.dim }).markup}
-        ${K.text(F.mono, "HAND-BUILT. NO TEMPLATES.", { x: 1516, y: 406, size: 19, tracking: 3.4, fill: C.ember2, anchor: "end" }).markup}`,
+        ${K.text(F.mono, "E075 / ASANSOL, INDIA / 2026", { x: 84, y: 406, size: 20, tracking: 3.2, fill: C.dim }).markup}
+        ${K.text(F.mono, "HAND-BUILT. NO TEMPLATES.", { x: 1516, y: 406, size: 20, tracking: 3.2, fill: C.ember2, anchor: "end" }).markup}`,
     }),
   );
 }
@@ -1006,7 +1000,7 @@ workCard({
   index: 1,
   tag: "OPEN SOURCE / MIT",
   title: "MINI SEARCH ENGINE",
-  pitch: "A full-text search engine for your own files that shows you why each hit ranked.",
+  pitch: "Explainable full-text search over your own files.",
   chips: ["PYTHON", "SQLITE FTS5", "BM25", "FASTAPI"],
   link: "minisearch.itsabhinaba.in",
   art: "search",
@@ -1015,8 +1009,8 @@ workCard({
   index: 2,
   tag: "AWS FIRST COMMIT 2026",
   title: "RECON-AGENT",
-  pitch: "A multi-agent engine that reconciles GST input tax credit and chases what is owed.",
-  chips: ["BEDROCK", "STRANDS SDK", "DYNAMODB", "REACT 19"],
+  pitch: "GST credit reconciliation, down to the supplier it chases.",
+  chips: ["REACT 19", "FASTAPI", "DYNAMODB", "WHATSAPP A2A"],
   link: "github.com/abhinaba75/gst-recon-agent",
   art: "agent",
 });
@@ -1024,7 +1018,7 @@ workCard({
   index: 3,
   tag: "TEAM BUILD / SEM 1",
   title: "VENDOR COMPLIANCE PORTAL",
-  pitch: "A four-tier onboarding platform. I owned the state engine, auth and RBAC.",
+  pitch: "Four tiers of onboarding, one state machine I owned.",
   chips: ["VANILLA JS", "FIREBASE AUTH", "CHART.JS", "LOCALDB"],
   link: "github.com/abhinaba75/b2b-vendor-onboarding-compliance-ojt-sem1-pst",
   art: "portal",

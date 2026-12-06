@@ -16,9 +16,7 @@ export const FONT_DIR = path.join(HERE, "fonts");
 const FONT_FILES = {
   display: "Anton-Regular.ttf",
   serif: "InstrumentSerif-Italic.ttf",
-  serifRoman: "InstrumentSerif-Regular.ttf",
   mono: "DMMono-Regular.ttf",
-  monoMedium: "DMMono-Medium.ttf",
 };
 
 const cache = new Map();
@@ -75,7 +73,7 @@ function layout(key, str, size, tracking) {
     x += glyph.advanceWidth * scale + tracking;
     prev = glyph;
   }
-  return { glyphs, width: Math.max(0, x - tracking), size, dx: 0 };
+  return { glyphs, width: Math.max(0, x - tracking) };
 }
 
 /** Width of a string in user units, without emitting anything. */
@@ -116,11 +114,6 @@ export function text(key, str, opts = {}) {
     .filter(Boolean)
     .join(" ");
   return { markup: `<path ${attrs}/>`, width };
-}
-
-/** Uppercase label in the mono face, with the tracking the whole design uses. */
-export function label(str, opts = {}) {
-  return text(opts.font || "mono", str, { tracking: 3.2, size: 22, ...opts });
 }
 
 /** Uppercase text centred vertically on a given line box. */

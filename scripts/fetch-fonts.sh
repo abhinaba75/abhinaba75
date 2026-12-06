@@ -9,7 +9,5 @@ base="https://raw.githubusercontent.com/google/fonts/main/ofl"
 fetch() { curl -fsSL "$base/$1" -o "$dir/$(basename "$1")"; }
 fetch "anton/Anton-Regular.ttf"
 fetch "instrumentserif/InstrumentSerif-Italic.ttf"
-fetch "instrumentserif/InstrumentSerif-Regular.ttf"
 fetch "dmmono/DMMono-Regular.ttf"
-fetch "dmmono/DMMono-Medium.ttf"
 echo "fonts ready in $dir"

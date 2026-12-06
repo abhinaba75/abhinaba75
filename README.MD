@@ -1,6 +1,6 @@
 <h1>ABHINABA DAS</h1>
 
-<p><strong>Software engineer</strong>, India<br>
+<p><a href="https://github.com/abhinaba75"><img src="https://avatars.githubusercontent.com/u/220848672?v=4" width="48" height="48" align="middle" alt="Abhinaba Das"></a> <strong>Software engineer</strong>, India<br>
 <sub>Open to work</sub></p>
 
 <p>I build search, reconciliation and payments software.<br>
@@ -13,7 +13,7 @@ Each one shows its working: a BM25 score, an audit row, a receipt.</p>
 <p>Python and SQLite FTS5, with its own Lucene-style BM25 in place of FTS5's. It searches your files and opens every hit with its term frequencies, document frequencies and the score that ranked it.</p>
 <p><sub><a href="https://github.com/abhinaba75/mini-search-engine">Source</a> · <a href="https://minisearch.itsabhinaba.in">Live</a></sub></p>
 <p><a href="https://minisearch.itsabhinaba.in"><picture>
-<source media="(max-width: 500px)" srcset="media/mini-search-phone.png">
+<source media="(max-width: 1200px)" srcset="media/mini-search-phone.png">
 <img src="media/mini-search.png" width="100%" alt="The Mini Search demo answering the query 'ranking -draft', with the evidence panel open on the top hit to show its term frequency, document frequency, IDF and BM25 score.">
 </picture></a></p>
 
@@ -31,7 +31,7 @@ Each one shows its working: a BM25 score, an audit row, a receipt.</p>
 <p>Vanilla JS, Firebase Auth and Chart.js. Vendor onboarding behind a four-tier approval chain: Super Admin, operations, procurement, then the vendor. I built the auth, the permission guards and the routing between tiers; a teammate built the interface.</p>
 <p><sub><a href="https://github.com/abhinaba75/b2b-vendor-onboarding-compliance-ojt-sem1-pst">Source</a> · <a href="https://b2b-vendor-onboarding-compliance-oj.vercel.app">Demo</a></sub></p>
 <p><a href="https://b2b-vendor-onboarding-compliance-oj.vercel.app"><picture>
-<source media="(max-width: 500px)" srcset="media/vendor-phone.jpg">
+<source media="(max-width: 1200px)" srcset="media/vendor-phone.jpg">
 <img src="media/vendor.jpg" width="100%" alt="The vendor portal signed in as Super Admin: three counts above the operations approval queue and the approved companies table.">
 </picture></a></p>
 
@@ -47,7 +47,7 @@ Each one shows its working: a BM25 score, an audit row, a receipt.</p>
 <sub><a href="https://pay.itsabhinaba.in">pay.itsabhinaba.in</a></sub></p>
 
 <p><a href="https://pay.itsabhinaba.in"><picture>
-<source media="(max-width: 500px)" srcset="media/pay-phone.jpg">
+<source media="(max-width: 1200px)" srcset="media/pay-phone.jpg">
 <img src="media/pay.jpg" width="100%" alt="The Pay portal: 'Freelance software services' beside a card that takes an amount and pays through Razorpay, with the running total paid through the portal underneath.">
 </picture></a></p>
 

@@ -29,8 +29,12 @@
 <p align="center">
   <picture>
     <source media="(max-width: 1200px)" srcset="media/solar-orbit-phone.webp">
-    <img src="media/solar-orbit.webp" width="100%" alt="Orbit Log: 26 weeks of contributions, 8 June to 6 December 2026 — 182 of 182 days active, 925 contributions, peak day 38.">
+    <img src="media/solar-orbit.webp" width="100%" alt="Orbit Log: 26 weeks of contributions, 8 June to 6 December 2026 — 182 of 182 days active, 927 contributions, peak day 38.">
   </picture>
+</p>
+
+<p align="center">
+  <sub>Solar System · planets are languages, moons are the repositories I wrote · figures from 6 December 2026</sub>
 </p>
 
 <p align="center">

@@ -1,7 +1,12 @@
-// Builds a static HTML preview of the GitHub profile README.
-// Usage: node scripts/build.js  (writes dist/index.html)
+// Builds a static preview of the GitHub profile README.
+//
+//   node scripts/build.js
+//
+// It is a rendering check, not a second product: the markup mirrors what
+// GitHub's markdown pipeline produces (same element set, same sanitising rules
+// for the tags used here) so layout problems show up before a push.
 
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { cp, mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -21,16 +26,25 @@ function wrap(body) {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Abhinaba Das — Profile</title>
+  <title>Abhinaba Das — profile README preview</title>
   <style>
     :root {
       color-scheme: dark;
       --bg: #0d1117;
       --fg: #e6edf3;
       --muted: #8b949e;
-      --accent: #ff5500;
+      --accent: #4493f8;
       --border: #30363d;
       --code-bg: #161b22;
+    }
+    html[data-theme="light"] {
+      color-scheme: light;
+      --bg: #ffffff;
+      --fg: #1f2328;
+      --muted: #59636e;
+      --accent: #0969da;
+      --border: #d1d9e0;
+      --code-bg: #f6f8fa;
     }
     * { box-sizing: border-box; }
     body {
@@ -38,66 +52,58 @@ function wrap(body) {
       background: var(--bg);
       color: var(--fg);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-      line-height: 1.6;
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
     }
-    main {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 40px 24px 80px;
+    main { max-width: 1012px; margin: 0 auto; padding: 32px 32px 96px; }
+    .banner {
+      display: flex; justify-content: space-between; gap: 16px; align-items: center;
+      margin: 0 0 28px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
+      font-size: 12px; color: var(--muted);
     }
+    .banner code { background: var(--code-bg); padding: 2px 6px; border-radius: 6px; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     img { max-width: 100%; height: auto; }
-    h1, h2, h3, h4 { margin: 1.6em 0 0.6em; line-height: 1.25; }
-    h1 { font-size: 1.9em; border-bottom: 1px solid var(--border); padding-bottom: 0.3em; }
-    h2 { font-size: 1.5em; border-bottom: 1px solid var(--border); padding-bottom: 0.3em; }
-    h3 { font-size: 1.2em; }
-    p { margin: 0.8em 0; }
-    ul, ol { padding-left: 1.6em; }
-    li { margin: 0.25em 0; }
-    pre {
-      background: var(--code-bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 14px 16px;
-      overflow-x: auto;
-      font-size: 0.88em;
-    }
-    code {
-      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-      font-size: 0.9em;
-    }
-    :not(pre) > code {
-      background: var(--code-bg);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 0.15em 0.35em;
-    }
-    blockquote {
-      margin: 0.8em 0;
-      padding: 0.2em 1em;
-      border-left: 4px solid var(--border);
-      color: var(--muted);
-    }
-    table { border-collapse: collapse; width: 100%; margin: 1em 0; }
-    th, td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
-    th { background: var(--code-bg); }
-    tr:nth-child(even) td { background: rgba(255, 255, 255, 0.02); }
-    hr { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
-    .banner {
-      text-align: center;
-      margin: 0 0 2em;
-      font-size: 0.9em;
-      color: var(--muted);
-    }
-    .banner a { color: var(--muted); }
+    h1, h2, h3, h4 { margin: 24px 0 16px; line-height: 1.25; font-weight: 600; }
+    h1 { font-size: 2em; padding-bottom: .3em; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.5em; padding-bottom: .3em; border-bottom: 1px solid var(--border); }
+    h3 { font-size: 1.25em; }
+    p { margin: 0 0 16px; }
+    ul, ol { padding-left: 2em; margin: 0 0 16px; }
+    li { margin: 4px 0; }
+    li::marker { color: var(--muted); }
+    strong { font-weight: 600; }
+    em { font-style: italic; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 24px 0; }
+    pre { background: var(--code-bg); border-radius: 6px; padding: 16px; overflow: auto; font-size: 85%; }
+    code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    :not(pre) > code { background: var(--code-bg); border-radius: 6px; padding: .2em .4em; font-size: 85%; }
+    blockquote { margin: 0 0 16px; padding: 0 1em; color: var(--muted); border-left: .25em solid var(--border); }
+    table { border-collapse: collapse; width: 100%; margin: 0 0 16px; display: block; overflow: auto; }
+    th, td { border: 1px solid var(--border); padding: 6px 13px; }
+    tr:nth-child(2n) td { background: color-mix(in srgb, var(--code-bg) 60%, transparent); }
+    details { margin: 0 0 16px; }
+    summary { cursor: pointer; font-weight: 600; }
+    .center { text-align: center; }
+    .center img { display: inline-block; }
   </style>
 </head>
 <body>
   <main>
-    <div class="banner">Preview of <strong>README.MD</strong> from <a href="https://github.com/abhinaba75/abhinaba75">github.com/abhinaba75/abhinaba75</a></div>
+    <div class="banner">
+      <span>Preview of <code>README.MD</code> — <a href="https://github.com/abhinaba75/abhinaba75">abhinaba75/abhinaba75</a></span>
+      <span>
+        <a href="?theme=light">light</a> · <a href="?theme=dark">dark</a>
+      </span>
+    </div>
     ${body}
   </main>
+  <script>
+    const theme = new URLSearchParams(location.search).get("theme");
+    if (theme) document.documentElement.dataset.theme = theme;
+  </script>
 </body>
 </html>
 `;
@@ -111,12 +117,12 @@ export async function build() {
     const { marked } = await import("marked");
     body = marked.parse(md, { gfm: true, breaks: false });
   } catch {
-    // Fallback if `marked` was not installed: show the raw markdown.
     body = `<pre>${escapeHtml(md)}</pre>`;
   }
 
   const outDir = join(ROOT, "dist");
   await mkdir(outDir, { recursive: true });
+  await cp(join(ROOT, "assets"), join(outDir, "assets"), { recursive: true });
   await writeFile(join(outDir, "index.html"), wrap(body));
 }
 

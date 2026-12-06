@@ -1,2 +1,4 @@
 node_modules/
 dist/
+scripts/assets/fonts/
+package-lock.json

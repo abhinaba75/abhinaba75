@@ -1,138 +1,105 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Double&weight=700&size=24&pause=800&color=FF5500&center=true&vCenter=true&width=600&height=60&lines=Welcome+to+Abhinaba%27s+Repo!;National+Champion+Poet+%F0%9F%94%A5;CS+Student+%7C+Builder+%7C+AI+Nerd" />
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Double&weight=700&size=24&pause=800&color=CC3300&center=true&vCenter=true&width=600&height=60&lines=Welcome+to+Abhinaba%27s+Repo!;National+Champion+Poet+%F0%9F%94%A5;CS+Student+%7C+Builder+%7C+AI+Nerd"
-      alt="Typing SVG" />
-  </picture>
+  <img src="assets/hero.svg" alt="Abhinaba Das — writer, developer, operator. BTech CS&AI at Polaris School of Technology, Asansol, India. Open to collaborate." />
 </p>
+
+<img src="assets/ticker.svg" alt="Search engines, payment rails, AI agents, open source, poetry — shipping from Asansol." />
+
+## The short version
+
+I'm **Abhinaba Das** — 18, a CS&AI undergrad at **Polaris School of Technology**, and a builder from Asansol, West Bengal.
+
+Most of what I ship is private: a **payment gateway** that settles in crypto and fiat, an **AI email studio** running on Cloudflare, and the writing platform behind **[itsabhinaba.in](https://itsabhinaba.in)**. What I can show you is below — a search engine that explains its own ranking, and a multi-agent system that reconciles GST input tax credit and chases what suppliers owe.
+
+The other half of the work is writing. In 2026 I was named one of the **Super 100 winners of Project Veer Gatha 5.0** — a 19.2 million participant competition — for a poem written for Captain Manoj Kumar Pandey, PVC.
+
+- **Currently** — shipping three products in public, learning how agents actually fail, writing at 3AM.
+- **Open to** — open source, hard backend problems, and people who argue about the last 10%.
+
+<img src="assets/ruler.svg" alt="" />
+
+## Selected work
+
+Three builds that show how I think. Every one is open source or live.
+
+<a href="https://github.com/abhinaba75/mini-search-engine">
+  <img src="assets/work-01.svg" alt="01 — Mini Search Engine. Open source, MIT. A full-text search engine for your own files that shows you why each hit ranked. Python, SQLite FTS5, BM25, FastAPI. Live at minisearch.itsabhinaba.in." />
+</a>
+
+<sub><a href="https://github.com/abhinaba75/mini-search-engine">Repository ↗</a> &nbsp;·&nbsp; <a href="https://minisearch.itsabhinaba.in">Live site ↗</a> &nbsp;·&nbsp; MIT licensed</sub>
+
+<a href="https://github.com/abhinaba75/gst-recon-agent">
+  <img src="assets/work-02.svg" alt="02 — Recon-Agent, built for AWS First Commit 2026. A multi-agent engine that reconciles GST input tax credit and chases what is owed. AWS Bedrock, Strands SDK, DynamoDB, React 19." />
+</a>
+
+<sub><a href="https://github.com/abhinaba75/gst-recon-agent">Repository ↗</a> &nbsp;·&nbsp; Built for AWS First Commit 2026</sub>
+
+<a href="https://github.com/abhinaba75/b2b-vendor-onboarding-compliance-ojt-sem1-pst">
+  <img src="assets/work-03.svg" alt="03 — Vendor Compliance Portal, a team build. A four-tier onboarding platform where I owned the state engine, auth and RBAC. Vanilla JS, Firebase Auth, Chart.js, LocalDB." />
+</a>
+
+<sub><a href="https://github.com/abhinaba75/b2b-vendor-onboarding-compliance-ojt-sem1-pst">Repository ↗</a> &nbsp;·&nbsp; <a href="https://b2b-vendor-onboarding-compliance-oj.vercel.app">Live demo ↗</a> &nbsp;·&nbsp; With Mohd. Maaz Khan</sub>
+
+<details>
+<summary><strong>What is actually inside them</strong></summary>
+
+<br />
+
+**Mini Search Engine** — point it at a folder, index it, search with words, `"exact phrases"` and `-exclusions`. Every hit carries an escaped preview and a *why this ranked* panel with the real tf, df, IDF and BM25 numbers. One SQLite file, no daemon, plus native desktop builds for macOS, Windows and Linux.
+
+**Recon-Agent** — four sub-agents read a GSTR-2B, match it against the purchase register, flag mismatches under Rule 88D and Section 16(2)(aa), and route supplier recovery over WhatsApp. The dashboard renders a snapshot exported from a real engine run, never a fabricated one.
+
+**Vendor Compliance Portal** — a Super Admin → Operations Admin → Procurement Manager → Vendor chain with partitioned local storage, a hand-written RBAC guard, audit trails and expiration maths. Built with Mohd. Maaz Khan, who owned the interface; I owned the state machine.
+
+</details>
+
+## Running in production
+
+<img src="assets/live.svg" alt="Three live properties: PAY, a crypto and fiat payment gateway; MAIL, an AI email studio; and SITE, a writer's home." />
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abhinaba75&color=FF5500&style=flat-square&label=Profile+Views" />
-  &nbsp;
-  <a href="https://pay.itsabhinaba.in">
-          <img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/abhinaba75/abhinaba75/main/data/metrics.json&query=$.payto_views&label=pay.itsabhinaba.in&suffix=%20views&color=FF5500&style=flat-square&logo=firefox&logoColor=white" alt="paytoabhinaba views"/>
-  </a>
-  &nbsp;
-  <a href="https://itsabhinaba.in">
-          <img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/abhinaba75/abhinaba75/main/data/metrics.json&query=$.abhinaba_views&label=itsabhinaba.in&suffix=%20views&color=CC3300&style=flat-square&logo=firefox&logoColor=white" alt="abhinaba views"/> 
-  </a>
+  <a href="https://pay.itsabhinaba.in"><code>pay.itsabhinaba.in</code></a> &nbsp;·&nbsp;
+  <a href="https://email.itsabhinaba.in"><code>email.itsabhinaba.in</code></a> &nbsp;·&nbsp;
+  <a href="https://itsabhinaba.in"><code>itsabhinaba.in</code></a>
 </p>
 
----
+<img src="assets/ruler.svg" alt="" />
 
-## About Me
+## The toolkit
 
-```python
-abhinaba = {
-    "name"      : "Abhinaba Das",
-    "age"       : 18,
-    "location"  : "Asansol, West Bengal 🇮🇳",
-    "title"     : ["National Champion Poet ", "CS Student", "Full-Stack Dev"],
-    "education" : "CBSE Class 12 → JEE → CS Undergrad",
-    "currently" : [
-        "Building crypto payment systems ",
-        "Exploring AI models & LLMs",
-    ],
-    "ask_me_about" : ["Web Dev", "Blockchain/Crypto", "AI", "Poetry", "Gaming"],
-    "fun_fact"     : "I debug code at 2AM and write poetry at 3AM ",
-}
+<img src="assets/toolkit.svg" alt="The toolkit in three layers. Languages: Python, TypeScript, JavaScript, Go. Product: React, Node, FastAPI, Tailwind. Infrastructure: AWS, Bedrock, Cloudflare, Docker, SQLite, Git." />
+
+I pick boring tools for the spine — Python, TypeScript, SQLite, Postgres — and sharp ones at the edges: Bedrock and Strands when a model has to reason, Cloudflare Workers when latency is the feature, Docker when "it works on my machine" stops being funny.
+
+## Off-screen
+
+<img src="assets/quote.svg" alt="“I debug code at 2AM and write poetry at 3AM.” — Abhinaba Das" />
+
+## Find me
+
+<p align="center">
+  <a href="https://github.com/abhinaba75">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://x.com/abhinaba_75">X</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/notabhinaba.75">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://discord.com/users/e075">Discord</a> &nbsp;·&nbsp;
+  <a href="https://itsabhinaba.in">itsabhinaba.in</a> &nbsp;·&nbsp;
+  <a href="mailto:hi@itsabhinaba.in">hi@itsabhinaba.in</a>
+</p>
+
+<img src="assets/footer.svg" alt="Let's build the thing. E075, Asansol, India, 2026. Hand-built, no templates." />
+
+<details>
+<summary>Colophon</summary>
+
+<br />
+
+Every graphic on this page is hand-built SVG, generated from [`scripts/generate-assets.mjs`](scripts/generate-assets.mjs) and committed to this repository. No badge services, no stat-card APIs, no tracking pixels — the page has no outside dependency that can rate-limit, rebrand or disappear.
+
+The type is Anton, Instrument Serif and DM Mono, converted to outlines so it renders identically on every machine. All motion is CSS inside each SVG and switches off under `prefers-reduced-motion`.
+
+```bash
+npm install          # once
+npm run assets       # rebuild assets/*.svg
+npm run preview      # read the page locally at http://localhost:4173
 ```
----
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=abhinaba75&theme=dark&background=0d0d0d&ring=FF5500&fire=FF5500&currStreakLabel=FF5500&sideLabels=cccccc&dates=888888&border=FF5500" alt="Streak" />
-  </a>
-</p>
-
----
-
-## Tech Stack
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Frameworks & Runtime**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-**Blockchain & Payments Integrations**
-
-![Web3](https://img.shields.io/badge/Web3-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![NOWPayments](https://img.shields.io/badge/NOWPayments-00C26F?style=for-the-badge&logo=bitcoin&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=3395FF)
-![PayPal](https://img.shields.io/badge/PayPal-FFFFFF?style=for-the-badge&logo=paypal&logoColor=blue)
----
-
-## 🚀 What I’m Building
-
-| Project | Stack | Status | Site Visibility |
-|---|---|---|---|
-|**Crypto and Fiat Payment Gateway** | Node.js · NOWPayments API · Web3 · RazorPay | 🔨 Active | Public |
-|**Personal Site** | HTML · CSS · JS · Node · TypeScript · React | 🔨 Active | Public |
-|**Email App with Cloudflare, Resend and Groq API Integration** | HTML · CSS · JS · Node · TypeScript · React | 🔨 Active | Private |
-
----
-
-## Fun Facts
-
-- **National Champion Poet** — yes, seriously
-- Obsessed with AI models’ working dynamics - Contributing to GLM ecosystem
-- Best code gets written past midnight
-
----
-
-## Connect With Me
-
-<p align="center">
-  <a href="https://github.com/abhinaba75">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://discord.com/users/e075">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/notabhinaba.75">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:hi@itsabhinaba.in">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://itsabhinaba.in">
-    <img src="https://img.shields.io/badge/Website-FF5500?style=for-the-badge&logo=firefoxbrowser&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Double&size=14&duration=4000&pause=1000&color=FF5500&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile+%F0%9F%94%A5;Star+a+repo+if+you+like+what+you+see+%E2%AD%90;Built+with+%E2%9D%A4%EF%B8%8F+from+Asansol%2C+India" alt="Footer" />
-</p>
+</details>

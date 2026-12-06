@@ -48,7 +48,7 @@
 
 <h2>TOOLKIT</h2>
 
-<p>Python · TypeScript · Go · React 19 · FastAPI · Cloudflare Workers · D1 · R2 · DynamoDB · Postgres · Docker · AWS</p>
+<p>Python · TypeScript · JavaScript · React 19 · FastAPI · Cloudflare Workers · D1 · R2 · DynamoDB · SQLite · AWS · Firebase</p>
 
 <h2>ELSEWHERE</h2>
 

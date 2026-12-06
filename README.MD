@@ -32,17 +32,26 @@ Each one shows its working: a BM25 score, an audit row, a receipt.</p>
 <p><sub>Team build, 2026</sub></p>
 <p>Vanilla JS, Firebase Auth and Chart.js. Vendor onboarding behind a four-tier approval chain: Super Admin, operations, procurement, then the vendor. I built the auth, the permission guards and the routing between tiers; a teammate built the interface.</p>
 <p><sub><a href="https://github.com/abhinaba75/b2b-vendor-onboarding-compliance-ojt-sem1-pst">Source</a> · <a href="https://b2b-vendor-onboarding-compliance-oj.vercel.app">Demo</a></sub></p>
+<p><a href="https://b2b-vendor-onboarding-compliance-oj.vercel.app"><picture>
+<source media="(max-width: 500px)" srcset="media/vendor-phone.jpg">
+<img src="media/vendor.jpg" width="100%" alt="The vendor portal signed in as Super Admin: three counts above the operations approval queue and the approved companies table.">
+</picture></a></p>
 
 <h2>LIVE</h2>
-
-<p><strong>PAY</strong>: invoice portal with Razorpay checkout<br>
-<sub><a href="https://pay.itsabhinaba.in">pay.itsabhinaba.in</a></sub></p>
 
 <p><strong>MAIL</strong>: The Daily Brief, one desk for every Cloudflare mailbox, with inboxes, aliases, forwarding and templates<br>
 <sub><a href="https://email.itsabhinaba.in">email.itsabhinaba.in</a></sub></p>
 
 <p><strong>SITE</strong>: personal site and blog on a hand-built CMS<br>
 <sub><a href="https://itsabhinaba.in">itsabhinaba.in</a></sub></p>
+
+<p><strong>PAY</strong>: invoice portal with Razorpay checkout<br>
+<sub><a href="https://pay.itsabhinaba.in">pay.itsabhinaba.in</a></sub></p>
+
+<p><a href="https://pay.itsabhinaba.in"><picture>
+<source media="(max-width: 500px)" srcset="media/pay-phone.jpg">
+<img src="media/pay.jpg" width="100%" alt="The Pay portal: 'Freelance software services' beside a card that takes an amount and pays through Razorpay, with the running total paid through the portal underneath.">
+</picture></a></p>
 
 <h2>EDUCATION</h2>
 

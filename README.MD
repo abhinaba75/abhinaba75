@@ -59,4 +59,4 @@ Each one shows its working: a BM25 score, an audit row, a receipt.</p>
 
 <p>Python · TypeScript · React 19 · FastAPI · Cloudflare Workers · DynamoDB · D1 · R2 · AWS</p>
 
-<p><a href="https://github.com/abhinaba75">GitHub</a> · <a href="https://x.com/abhinaba_75">X</a> · <a href="https://www.instagram.com/abhinaba75/">Instagram</a> · <a href="https://orcid.org/0009-0004-9784-2948">ORCID</a> · <a href="mailto:hi@itsabhinaba.in">hi@itsabhinaba.in</a></p>
+<p><sub><a href="https://github.com/abhinaba75">GitHub</a> · <a href="https://x.com/abhinaba_75">X</a> · <a href="https://www.instagram.com/abhinaba75/">Instagram</a> · <a href="https://orcid.org/0009-0004-9784-2948">ORCID</a> · <a href="mailto:hi@itsabhinaba.in">hi@itsabhinaba.in</a></sub></p>

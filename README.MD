@@ -1,5 +1,3 @@
-<p><img src="https://avatars.githubusercontent.com/u/220848672?v=4" width="200" height="200" alt="Abhinaba Das"></p>
-
 <h1>ABHINABA DAS</h1>
 
 <p><strong>Software engineer</strong>, India<br>
@@ -60,7 +58,5 @@ Each one shows its working: a BM25 score, an audit row, a receipt.</p>
 <h2>TOOLKIT</h2>
 
 <p>Python · TypeScript · React 19 · FastAPI · Cloudflare Workers · DynamoDB · D1 · R2 · AWS</p>
-
-<h2>LINKS</h2>
 
 <p><a href="https://github.com/abhinaba75">GitHub</a> · <a href="https://x.com/abhinaba_75">X</a> · <a href="https://www.instagram.com/abhinaba75/">Instagram</a> · <a href="https://orcid.org/0009-0004-9784-2948">ORCID</a> · <a href="mailto:hi@itsabhinaba.in">hi@itsabhinaba.in</a></p>

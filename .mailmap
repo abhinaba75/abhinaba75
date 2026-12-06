@@ -1,0 +1,9 @@
+# One identity for this repository.
+#
+# The history was rebuilt so every commit is authored and committed by the
+# account that owns it. These aliases used to appear in the log; mapping them
+# here keeps `git shortlog`, `git log` and any future import showing one person.
+Abhinaba Das <220848672+abhinaba75@users.noreply.github.com> <abhinabadas94348@gmail.com>
+Abhinaba Das <220848672+abhinaba75@users.noreply.github.com> <hi@itsabhinaba.in>
+Abhinaba Das <220848672+abhinaba75@users.noreply.github.com> <rahulbhingraj@gmail.com>
+Abhinaba Das <220848672+abhinaba75@users.noreply.github.com> <284608188+rahulbhingraj@users.noreply.github.com>

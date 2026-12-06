@@ -12,12 +12,12 @@ Most of the code I ship lives in private repos, but the products don't: an **inv
 
 The other half of the work is writing. In 2026 I was named one of the **Super 100 winners of Project Veer Gatha 5.0** — a 19.2 million participant competition — for a poem written for Captain Manoj Kumar Pandey, PVC.
 
-- **Currently** — shipping three products in public, learning how agents actually fail, writing at 3AM.
+- **Currently** — shipping in public, learning how agents actually fail, writing at 3AM.
 - **Open to** — open source, hard backend problems, and people who argue about the last 10%.
 
 ## Selected work
 
-Three builds that show how I think. Every one is open source or live.
+Three builds that show how I think. All three are public.
 
 <a href="https://github.com/abhinaba75/mini-search-engine">
   <img src="assets/work-01.svg" alt="01 — Mini Search Engine. Open source, MIT. An explainable full-text search engine for your own files. Python, SQLite FTS5, BM25, FastAPI. Live at minisearch.itsabhinaba.in." />
@@ -90,12 +90,12 @@ I pick boring tools for the spine — Python, TypeScript, SQLite, plain HTTP —
 
 <br />
 
-Every graphic on this page is hand-built SVG, generated from [`scripts/generate-assets.mjs`](scripts/generate-assets.mjs) and committed to this repository. No badge services, no stat-card APIs, no tracking pixels — the page has no outside dependency that can rate-limit, rebrand or disappear.
+Every graphic on this page is hand-built SVG, generated from [`scripts/generate-assets.mjs`](scripts/generate-assets.mjs) — one module per composition in [`scripts/scenes`](scripts/scenes) — and committed to this repository. No badge services, no stat-card APIs, no tracking pixels — the page has no outside dependency that can rate-limit, rebrand or disappear.
 
 The type is Anton, Instrument Serif and DM Mono, converted to outlines so it renders identically on every machine. All motion is CSS inside each SVG and switches off under `prefers-reduced-motion`.
 
 ```bash
-npm install                   # once
+npm ci                        # once, from the committed lockfile
 bash scripts/fetch-fonts.sh   # OFL fonts, needed only to regenerate
 npm run assets                # rebuild assets/*.svg
 npm run preview               # read the page locally at http://localhost:4173

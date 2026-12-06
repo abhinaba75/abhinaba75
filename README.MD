@@ -5,7 +5,9 @@
 <p><strong>Software engineer</strong> — Asansol, India<br>
 <sub>Open to work · B.Tech CS&amp;AI, Polaris School of Technology</sub></p>
 
+<blockquote>
 <p>I build software that shows its work — search that explains its ranking, a GST engine that explains its verdicts, an invoice portal people pay through.</p>
+</blockquote>
 
 <h2>SELECTED WORK</h2>
 

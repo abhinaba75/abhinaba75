@@ -25,19 +25,19 @@ Three builds that show how I think. Every one is open source or live.
   <img src="assets/work-01.svg" alt="01 — Mini Search Engine. Open source, MIT. A full-text search engine for your own files that shows you why each hit ranked. Python, SQLite FTS5, BM25, FastAPI. Live at minisearch.itsabhinaba.in." />
 </a>
 
-<sub><a href="https://github.com/abhinaba75/mini-search-engine">Repository ↗</a> &nbsp;·&nbsp; <a href="https://minisearch.itsabhinaba.in">Live site ↗</a> &nbsp;·&nbsp; MIT licensed</sub>
+<sub><a href="https://github.com/abhinaba75/mini-search-engine">Repository</a> &nbsp;·&nbsp; <a href="https://minisearch.itsabhinaba.in">Live site</a> &nbsp;·&nbsp; MIT licensed</sub>
 
 <a href="https://github.com/abhinaba75/gst-recon-agent">
   <img src="assets/work-02.svg" alt="02 — Recon-Agent, built for AWS First Commit 2026. A multi-agent engine that reconciles GST input tax credit and chases what is owed. AWS Bedrock, Strands SDK, DynamoDB, React 19." />
 </a>
 
-<sub><a href="https://github.com/abhinaba75/gst-recon-agent">Repository ↗</a> &nbsp;·&nbsp; Built for AWS First Commit 2026</sub>
+<sub><a href="https://github.com/abhinaba75/gst-recon-agent">Repository</a> &nbsp;·&nbsp; Built for AWS First Commit 2026</sub>
 
 <a href="https://github.com/abhinaba75/b2b-vendor-onboarding-compliance-ojt-sem1-pst">
   <img src="assets/work-03.svg" alt="03 — Vendor Compliance Portal, a team build. A four-tier onboarding platform where I owned the state engine, auth and RBAC. Vanilla JS, Firebase Auth, Chart.js, LocalDB." />
 </a>
 
-<sub><a href="https://github.com/abhinaba75/b2b-vendor-onboarding-compliance-ojt-sem1-pst">Repository ↗</a> &nbsp;·&nbsp; <a href="https://b2b-vendor-onboarding-compliance-oj.vercel.app">Live demo ↗</a> &nbsp;·&nbsp; With Mohd. Maaz Khan</sub>
+<sub><a href="https://github.com/abhinaba75/b2b-vendor-onboarding-compliance-ojt-sem1-pst">Repository</a> &nbsp;·&nbsp; <a href="https://b2b-vendor-onboarding-compliance-oj.vercel.app">Live demo</a> &nbsp;·&nbsp; With Mohd. Maaz Khan</sub>
 
 <details>
 <summary><strong>What is actually inside them</strong></summary>

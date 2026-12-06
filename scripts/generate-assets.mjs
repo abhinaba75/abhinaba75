@@ -431,7 +431,7 @@ function ruler() {
       css: `.spark { animation: travel 7.5s cubic-bezier(.55,0,.45,1) infinite; }
             @keyframes travel { 0% { transform: translateX(-260px); } 70%, 100% { transform: translateX(1600px); } }`,
       body: `<g>${ticks}</g>
-        <line x1="0" y1="15" x2="${W}" y2="15" stroke="#8B98AC" stroke-opacity="0.30" stroke-width="2"/>
+        <line x1="0" y1="15" x2="${W}" y2="15" stroke="#7C8AA0" stroke-opacity="0.48" stroke-width="2"/>
         <rect x="0" y="13.5" width="260" height="3" fill="url(#spark)" class="spark"/>
         ${diamond(30, 15, 4, C.ember, 0.8)}`,
     }),
@@ -906,17 +906,19 @@ function quote() {
         <rect x="1" y="1" width="${W - 2}" height="468" rx="32" stroke="url(#quoteEdge)" stroke-width="2"/>
 
         ${K.text(F.serif, "“", { x: 92, y: 232, size: 260, fill: C.ember, opacity: 0.14, className: "mark" }).markup}
-        <g opacity="0.55">
-          <circle cx="1320" cy="216" r="92" stroke="#8FA3BE" stroke-opacity="0.20" stroke-width="1.5"/>
+        <g opacity="0.9">
+          <circle cx="1320" cy="216" r="104" stroke="#A9BCD6" stroke-opacity="0.30" stroke-width="2"/>
+          <circle cx="1320" cy="216" r="98" stroke="#A9BCD6" stroke-opacity="0.12" stroke-width="1.5"/>
           ${Array.from({ length: 12 }, (_, i) => {
             const a = (i / 12) * Math.PI * 2;
-            const r1 = i % 3 === 0 ? 76 : 83;
-            return `<line x1="${K.n(1320 + Math.cos(a) * r1)}" y1="${K.n(216 + Math.sin(a) * r1)}" x2="${K.n(1320 + Math.cos(a) * 88)}" y2="${K.n(216 + Math.sin(a) * 88)}" stroke="#8FA3BE" stroke-opacity="${i % 3 === 0 ? 0.5 : 0.25}" stroke-width="1.5" stroke-linecap="round"/>`;
+            const r1 = i % 3 === 0 ? 84 : 92;
+            return `<line x1="${K.n(1320 + Math.cos(a) * r1)}" y1="${K.n(216 + Math.sin(a) * r1)}" x2="${K.n(1320 + Math.cos(a) * 99)}" y2="${K.n(216 + Math.sin(a) * 99)}" stroke="#A9BCD6" stroke-opacity="${i % 3 === 0 ? 0.65 : 0.34}" stroke-width="2" stroke-linecap="round"/>`;
           }).join("")}
-          <line x1="1320" y1="216" x2="1320" y2="152" stroke="${C.ember}" stroke-opacity="0.8" stroke-width="3" stroke-linecap="round"/>
-          <line x1="1320" y1="216" x2="1364" y2="216" stroke="#C6D1E0" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+          <line x1="1320" y1="216" x2="1320" y2="146" stroke="${C.ember}" stroke-opacity="0.95" stroke-width="3.5" stroke-linecap="round"/>
+          <line x1="1320" y1="216" x2="1372" y2="216" stroke="#C6D1E0" stroke-opacity="0.7" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="1320" cy="216" r="5" fill="${C.ember}"/>
           <g class="clockSec" style="transform-box: view-box; transform-origin: 1320px 216px;">
-            <line x1="1320" y1="232" x2="1320" y2="140" stroke="${C.gold}" stroke-opacity="0.65" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="1320" y1="234" x2="1320" y2="132" stroke="${C.gold}" stroke-opacity="0.8" stroke-width="1.8" stroke-linecap="round"/>
           </g>
         </g>
 
@@ -988,8 +990,7 @@ function footer() {
 
         <line x1="84" y1="368" x2="1516" y2="368" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
         ${K.text(F.mono, "E075 / ASANSOL, INDIA / 2026", { x: 84, y: 406, size: 19, tracking: 3.4, fill: C.dim }).markup}
-        ${K.text(F.mono, "HAND-BUILT. NO TEMPLATES.", { x: 1516, y: 406, size: 19, tracking: 3.4, fill: C.ember2, anchor: "end" }).markup}
-        <rect x="${1516 - K.measure(F.mono, "HAND-BUILT. NO TEMPLATES.", 19, 3.4) - 22}" y="392" width="9" height="16" fill="${C.ember}" class="caret"/>`,
+        ${K.text(F.mono, "HAND-BUILT. NO TEMPLATES.", { x: 1516, y: 406, size: 19, tracking: 3.4, fill: C.ember2, anchor: "end" }).markup}`,
     }),
   );
 }

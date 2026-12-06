@@ -14,7 +14,7 @@ Each one shows its working: a BM25 score, an audit row, a receipt.</p>
 <p><sub>Open source, MIT</sub></p>
 <p>Python and SQLite FTS5, with its own Lucene-style BM25 in place of FTS5's. It searches your files and opens every hit with its term frequencies, document frequencies and the score that ranked it.</p>
 <p><sub><a href="https://github.com/abhinaba75/mini-search-engine">Source</a> · <a href="https://minisearch.itsabhinaba.in">Live</a></sub></p>
-<p><img src="media/mini-search.png" width="100%" alt="Mini Search running the query 'ranking -draft'. Two hits are listed with their BM25 scores, and the first is opened to show a table of term frequency, document frequency, IDF and BM25 for the term 'ranking'."></p>
+<p><a href="https://minisearch.itsabhinaba.in"><img src="media/mini-search.png" width="100%" alt="The Mini Search demo answering the query 'ranking -draft'. The top hit scores 100 percent, BM25 1.45, and its evidence table lists the term 'ranking' with term frequency 3, document frequency 4, IDF 0.69 and BM25 1.10."></a></p>
 
 <hr>
 
@@ -38,7 +38,7 @@ Each one shows its working: a BM25 score, an audit row, a receipt.</p>
 <p><strong>MAIL</strong>: The Daily Brief, one desk for every Cloudflare mailbox, with inboxes, aliases, forwarding and templates<br>
 <sub><a href="https://email.itsabhinaba.in">email.itsabhinaba.in</a></sub></p>
 
-<p><strong>SITE</strong>: personal site and blog on a hand-built CMS, in React, Hono, Workers, D1 and R2<br>
+<p><strong>SITE</strong>: personal site and blog on a hand-built CMS<br>
 <sub><a href="https://itsabhinaba.in">itsabhinaba.in</a></sub></p>
 
 <h2>EDUCATION</h2>

@@ -36,13 +36,12 @@
 <p><strong>MAIL</strong> — The Daily Brief: every Cloudflare mailbox in one desk, with inboxes, aliases, forwarding and templates<br>
 <sub><a href="https://email.itsabhinaba.in">email.itsabhinaba.in</a></sub></p>
 
-<p><strong>SITE</strong> — a writing platform on a custom CMS: React, Hono, Workers, D1, R2<br>
+<p><strong>SITE</strong> — personal site and blog on a hand-built CMS: React, Hono, Workers, D1, R2<br>
 <sub><a href="https://itsabhinaba.in">itsabhinaba.in</a></sub></p>
 
-<h2>BACKGROUND</h2>
+<h2>EDUCATION</h2>
 
-<p><strong>2026</strong> — AWS First Commit, for Recon-Agent<br>
-<strong>Now</strong> — B.Tech, Computer Science &amp; Artificial Intelligence, Polaris School of Technology</p>
+<p><strong>B.Tech</strong> — Computer Science &amp; Artificial Intelligence, Polaris School of Technology</p>
 
 <h2>TOOLKIT</h2>
 

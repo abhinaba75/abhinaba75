@@ -5,7 +5,8 @@
 <p><strong>Software engineer</strong>, India<br>
 <sub>Open to work</sub></p>
 
-<p>I build search, reconciliation and payments software, and each one shows its working: a BM25 score, an audit row, a receipt.</p>
+<p>I build search, reconciliation and payments software.<br>
+Each one shows its working: a BM25 score, an audit row, a receipt.</p>
 
 <h2>WORK</h2>
 

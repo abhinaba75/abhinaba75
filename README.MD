@@ -8,7 +8,7 @@
 
 I'm **Abhinaba Das** — 18, a CS&AI undergrad at **Polaris School of Technology**, and a builder from Asansol, West Bengal.
 
-Most of the code I ship lives in private repos, but the products don't: an **invoice portal** that takes Razorpay payments, **The Daily Brief** — a mail client that folds every Cloudflare mailbox into one daily read — and the writing platform behind **[itsabhinaba.in](https://itsabhinaba.in)**. What I can show you is below: a search engine that explains its own ranking, and a GST credit engine that shows its work.
+Most of the code I ship lives in private repos, but the products don't: an **invoice portal** that takes Razorpay payments, **The Daily Brief** — which runs every Cloudflare mailbox you own, with inboxes, aliases, forwarding and templates in one place — and the writing platform behind **[itsabhinaba.in](https://itsabhinaba.in)**. What I can show you is below: a search engine that explains its own ranking, and a GST credit engine that shows its work.
 
 The other half of the work is writing. In 2026 I was named one of the **Super 100 winners of Project Veer Gatha 5.0** — a 19.2 million participant competition — for a poem written for Captain Manoj Kumar Pandey, PVC.
 

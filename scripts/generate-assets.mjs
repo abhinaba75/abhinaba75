@@ -11,6 +11,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as K from "./assets/svg-kit.mjs";
+import { liveProperties, projects } from "./projects.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "assets");
@@ -19,9 +20,6 @@ const W = 1600;
 /* ------------------------------------------------------------------ palette */
 
 const C = {
-  ink: "#04060A",
-  panel: "#080C13",
-  panelDeep: "#06090F",
   text: "#F4F7FB",
   soft: "#C6D1E0",
   muted: "#8B98AC",
@@ -31,7 +29,6 @@ const C = {
   gold: "#FFC46B",
   violet: "#7B61FF",
   mint: "#54E6C0",
-  hair: "rgba(255,255,255,0.10)",
 };
 
 const F = {
@@ -385,8 +382,8 @@ function ticker() {
         </linearGradient>
         <linearGradient id="edgeFadeGrad" x1="0" y1="0" x2="1" y2="0">
           ${K.stop("#000000", 1, "0")}
-          ${K.stop("#FFFFFF", 1, "0.08")}
-          ${K.stop("#FFFFFF", 1, "0.92")}
+          ${K.stop("#FFFFFF", 1, "0.13")}
+          ${K.stop("#FFFFFF", 1, "0.87")}
           ${K.stop("#000000", 1, "1")}
         </linearGradient>
         <mask id="edgeFade"><rect width="${W}" height="132" fill="url(#edgeFadeGrad)"/></mask>`,
@@ -633,11 +630,7 @@ function workCard({ index, tag, title, pitch, chips, link, art }) {
 /* ------------------------------------------------------------------ live row */
 
 function liveRow() {
-  const cols = [
-    { n: "01", name: "PAY", tag: "INVOICE PORTAL", url: "pay.itsabhinaba.in", x: 76 },
-    { n: "02", name: "MAIL", tag: "CLOUDFLARE MAIL", url: "email.itsabhinaba.in", x: 596 },
-    { n: "03", name: "SITE", tag: "WRITER'S HOME", url: "itsabhinaba.in", x: 1116 },
-  ];
+  const cols = liveProperties.map((property, i) => ({ ...property, x: 76 + i * 520 }));
 
   const col = cols
     .map(
@@ -893,7 +886,7 @@ function quote() {
         <line x1="${K.n(x + w2A)}" y1="${y2 + 16}" x2="${K.n(x + w2A + underline)}" y2="${y2 + 16}" stroke="${C.ember}" stroke-opacity="0.9" stroke-width="3" stroke-linecap="round" class="draw"/>
 
         ${K.text(F.mono, "ABHINABA DAS", { x, y: 420, size: 20, tracking: 4.4, fill: C.text }).markup}
-        ${K.text(F.mono, "/ VEER GATHA 5.0 / SUPER 100 / NATIONAL CHAMPION POET", { x: x + sigWidth + 26, y: 420, size: 20, tracking: 3.6, fill: C.dim }).markup}
+        ${K.text(F.mono, "/ VEER GATHA 5.0 / SUPER 100", { x: x + sigWidth + 26, y: 420, size: 20, tracking: 3.6, fill: C.dim }).markup}
 
         <circle cx="1330" cy="176" r="3" fill="${C.gold}" class="speck"/>
         <circle cx="1462" cy="300" r="2" fill="${C.ember}" class="speck" style="animation-delay:-4s"/>
@@ -964,33 +957,7 @@ mkdirSync(OUT, { recursive: true });
 console.log("writing assets/");
 hero();
 ticker();
-workCard({
-  index: 1,
-  tag: "OPEN SOURCE / MIT",
-  title: "MINI SEARCH ENGINE",
-  pitch: "Explainable full-text search over your own files.",
-  chips: ["PYTHON", "SQLITE FTS5", "BM25", "FASTAPI"],
-  link: "minisearch.itsabhinaba.in",
-  art: "search",
-});
-workCard({
-  index: 2,
-  tag: "AWS FIRST COMMIT 2026",
-  title: "RECON-AGENT",
-  pitch: "GST credit reconciliation, down to the supplier it chases.",
-  chips: ["REACT 19", "FASTAPI", "DYNAMODB", "WHATSAPP A2A"],
-  link: "github.com/abhinaba75/gst-recon-agent",
-  art: "agent",
-});
-workCard({
-  index: 3,
-  tag: "TEAM BUILD / SEM 1",
-  title: "VENDOR COMPLIANCE PORTAL",
-  pitch: "Four tiers of onboarding, one state machine I owned.",
-  chips: ["VANILLA JS", "FIREBASE AUTH", "CHART.JS", "LOCALDB"],
-  link: "github.com/abhinaba75/b2b-vendor-onboarding-compliance-ojt-sem1-pst",
-  art: "portal",
-});
+for (const project of projects) workCard(project);
 liveRow();
 toolkit();
 quote();

@@ -1,5 +1,4 @@
 {
-  "username": "abhinaba75",
   "widgets": [
     {
       "widgetId": "header",
@@ -11990,10 +11989,5 @@
     "templateStyle": "native",
     "transparentBackground": false
   },
-  "templateId": "terminal",
-  "profileSlug": "default",
-  "metadata": {
-    "revision": "rev_1796662797793_25v84",
-    "updatedAt": "2026-12-07T17:00:01.854Z"
-  }
+  "templateId": "terminal"
 }

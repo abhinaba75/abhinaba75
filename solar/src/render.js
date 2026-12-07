@@ -155,6 +155,11 @@ function glyphDefs(body) {
 
 const round = (value) => Math.round(value * 100) / 100;
 
+// The badge is only on the masthead; every card's accessible name carries the
+// same provenance so a directly opened image never passes off old data as new.
+const sourceNote = (data) =>
+  data.source === "stale" ? " — last GitHub read" : data.source === "snapshot" ? " — snapshot" : "";
+
 /* ---------- shapes ---------- */
 
 const rect = (x, y, w, h, r, fill, extra = "") =>
@@ -517,7 +522,7 @@ function sunCard(data, tier, avatarUrl) {
   return doc({
     w,
     h,
-    title: `${data.profile.name} — ${data.profile.publicRepos} public repositories`,
+    title: `${data.profile.name} — ${data.profile.publicRepos} public repositories${sourceNote(data)}`,
     defs: av.defs,
     body,
   });
@@ -597,7 +602,7 @@ function moonsCard(data, tier) {
   return doc({
     w,
     h,
-    title: `${data.profile.name} — the repositories he wrote`,
+    title: `${data.profile.name} — the repositories he wrote${sourceNote(data)}`,
     body,
   });
 }
@@ -647,7 +652,7 @@ function planetsCard(data, tier) {
   return doc({
     w,
     h,
-    title: `${data.profile.name} — language planets that move with his repositories`,
+    title: `${data.profile.name} — language planets that move with his repositories${sourceNote(data)}`,
     body,
   });
 }
@@ -753,7 +758,7 @@ function orbitCard(data, tier) {
   return doc({
     w,
     h,
-    title: `${data.profile.name} — 26 weeks in orbit, ${data.contributions.total} contributions`,
+    title: `${data.profile.name} — 26 weeks in orbit, ${data.contributions.total} contributions${sourceNote(data)}`,
     body,
   });
 }

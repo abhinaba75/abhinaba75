@@ -8,7 +8,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 1200px)" srcset="https://solar-system-live-profile-cards-h593fc-preview.freebuff.site/card/sun.svg?tier=phone">
-    <img src="https://solar-system-live-profile-cards-h593fc-preview.freebuff.site/card/sun.svg" width="100%" alt="The Sun: Abhinaba Das — B.Tech CS&amp;AI at Polaris School of Technology, software engineer helping open-source projects ship to production, currently building mini-search-engine. India, 10 public repositories.">
+    <img src="https://solar-system-live-profile-cards-h593fc-preview.freebuff.site/card/sun.svg" width="100%" alt="The Sun: Abhinaba Das — B.Tech CS&amp;AI at Polaris School of Technology, software engineer helping open-source projects ship to production, currently building mini-search-engine. India, public repositories.">
   </picture>
 </p>
 

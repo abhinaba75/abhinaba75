@@ -136,7 +136,7 @@ async function loadAvatar(env) {
 
 const CARD_HEADERS = {
   "content-type": "image/svg+xml; charset=utf-8",
-  "cache-control": `public, max-age=${SVG_TTL}, s-maxage=${SVG_TTL}, stale-while-revalidate=3600`,
+  "cache-control": `public, max-age=${SVG_TTL}, s-maxage=${SVG_TTL}, stale-while-revalidate=60`,
   "access-control-allow-origin": "*",
   "x-content-type-options": "nosniff",
 };
@@ -180,7 +180,7 @@ function page(tier) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Live solar system — Abhinaba Das</title>
+<title>Solar system — Abhinaba Das</title>
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
@@ -201,7 +201,7 @@ function page(tier) {
 </head>
 <body>
 <main>
-  <p class="eyebrow">Live from GitHub</p>
+  <p class="eyebrow">Drawn from GitHub</p>
   <h1>Solar System</h1>
   <p>These cards are drawn on request from GitHub data — repositories, stars, contributions and profile. Language shares come from the last full read; everything else refreshes every ten minutes. The orbits move, the stars breathe and the heatmap arrives as a wave: all inside the SVG.</p>
   <div class="switch">

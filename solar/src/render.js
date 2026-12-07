@@ -317,13 +317,13 @@ function avatar(cx, cy, r, dataUrl) {
 
 /* ---------- shared bits ---------- */
 
-function sectionLabel(x, y, label, tier, extra = "") {
+function sectionLabel(x, y, label, tier) {
   return text(x, y, label, {
     size: tier.label.size,
     fill: C.gold,
     spacing: tier.label.ls,
     mono: true,
-  }) + extra;
+  });
 }
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -349,7 +349,7 @@ function headerLive(w, pad, y, now, tier, source) {
   ].join("");
 }
 
-function footer(w, h, pad, tier, tagline) {
+function footer(w, pad, tier, tagline) {
   return [
     text(pad, tier.footerY, SITE, { size: tier.w > 900 ? 20 : 17, fill: C.muted, mono: true }),
     text(w - pad, tier.footerY, tagline, {
@@ -443,13 +443,13 @@ function heroCard(data, tier, avatarUrl) {
     }),
     headerLive(w, pad, tier.headerY, now, tier, data.source),
     planets,
-    footer(w, h, pad, tier, tier.w > 900 ? "planets = languages · moons = repositories" : "planets = languages"),
+    footer(w, pad, tier, tier.w > 900 ? "planets = languages · moons = repositories" : "planets = languages"),
   ].join("");
 
   return doc({
     w,
     h,
-    title: `${data.profile.name} — the solar system, live from GitHub`,
+    title: `${data.profile.name} — the solar system${data.source === "live" || !data.source ? ", live from GitHub" : data.source === "stale" ? ", from the last GitHub read" : ", from a GitHub snapshot"}`,
     defs: av.defs,
     body,
   });
@@ -459,7 +459,6 @@ function heroCard(data, tier, avatarUrl) {
 
 function sunCard(data, tier, avatarUrl) {
   const { w, pad, sunCard: card } = tier;
-  const now = new Date(data.generatedAt);
   const latest = data.projects[0]?.name || "mini-search-engine";
   const lead = clean(
     `B.Tech CS&AI at ${SCHOOL}. Software engineer, helping`,

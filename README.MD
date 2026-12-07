@@ -8,7 +8,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 1200px)" srcset="https://solar-system-live-profile-cards-h593fc-preview.freebuff.site/card/sun.svg?tier=phone&amp;v=2">
-    <img src="https://solar-system-live-profile-cards-h593fc-preview.freebuff.site/card/sun.svg?v=2" width="100%" alt="The Sun: Abhinaba Das — B.Tech CS&amp;AI at Polaris School of Technology, software engineer helping open-source projects ship to production, currently building mini-search-engine. India, public repositories.">
+    <img src="https://solar-system-live-profile-cards-h593fc-preview.freebuff.site/card/sun.svg?v=2" width="100%" alt="The Sun: Abhinaba Das — B.Tech CS&amp;AI at Polaris School of Technology, software engineer helping open-source projects ship to production, currently building mini-search-engine. India.">
   </picture>
 </p>
 
@@ -29,12 +29,12 @@
 <p align="center">
   <picture>
     <source media="(max-width: 1200px)" srcset="https://solar-system-live-profile-cards-h593fc-preview.freebuff.site/card/orbit.svg?tier=phone&amp;v=2">
-    <img src="https://solar-system-live-profile-cards-h593fc-preview.freebuff.site/card/orbit.svg?v=2" width="100%" alt="Orbit Log: the last 26 weeks of contributions, every active day plotted; the peak day is gold.">
+    <img src="https://solar-system-live-profile-cards-h593fc-preview.freebuff.site/card/orbit.svg?v=2" width="100%" alt="Orbit Log: the last 26 weeks of contributions, all 182 days plotted; the peak day is gold.">
   </picture>
 </p>
 
 <p align="center">
-  <sub>Solar System · planets are languages, moons are the repositories I wrote · drawn live from GitHub</sub>
+  <sub>Solar System · planets are languages, moons are the repositories I wrote · drawn from GitHub every ten minutes; language shares from the last full read</sub>
 </p>
 
 <p align="center">

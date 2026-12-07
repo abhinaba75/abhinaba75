@@ -15,6 +15,9 @@ const AVATAR_TTL = 24 * 60 * 60;
 
 const memory = { data: null, dataAt: 0, avatar: null, avatarAt: 0 };
 let schemaPromise = null;
+// A page loads five cards at once; they should share one read, not start five.
+let dataInFlight = null;
+let avatarInFlight = null;
 
 function database(env) {
   if (!env || !env.DB) return null;
@@ -66,7 +69,7 @@ async function loadData(env, token) {
     try {
       const value = JSON.parse(row.body);
       memory.data = value;
-      memory.dataAt = now;
+      memory.dataAt = row.updated_at;
       return value;
     } catch {
       // Fall through and refresh.
@@ -76,7 +79,12 @@ async function loadData(env, token) {
   let value;
   let reason = "";
   try {
-    value = await fetchLive(token);
+    if (!dataInFlight) {
+      dataInFlight = fetchLive(token).finally(() => {
+        dataInFlight = null;
+      });
+    }
+    value = await dataInFlight;
     value.source = "live";
   } catch (error) {
     reason = error && error.message ? error.message : String(error);
@@ -111,7 +119,12 @@ async function loadAvatar(env) {
 
   let value = row && row.body.startsWith("data:image/") ? row.body : SNAPSHOT.avatar;
   try {
-    value = await fetchAvatar();
+    if (!avatarInFlight) {
+      avatarInFlight = fetchAvatar().finally(() => {
+        avatarInFlight = null;
+      });
+    }
+    value = await avatarInFlight;
     await writeRow(env, "avatar", value, now);
   } catch {
     // The bundled portrait is the same face; keep drawing.
@@ -132,17 +145,22 @@ async function cardResponse(name, tier, token, env) {
   if (!CARD_NAMES.includes(name)) return new Response("not found", { status: 404 });
   const [data, avatar] = await Promise.all([loadData(env, token), loadAvatar(env)]);
   let svg;
+  let source = data.source || "live";
+  let generatedAt = data.generatedAt || "";
   try {
     svg = renderCard(name, data, tier, avatar);
   } catch {
-    svg = renderCard(name, SNAPSHOT, tier, avatar);
+    const fallback = { ...SNAPSHOT, source: "snapshot" };
+    source = "snapshot";
+    generatedAt = fallback.generatedAt;
+    svg = renderCard(name, fallback, tier, avatar);
   }
   if (!svg) return new Response("not found", { status: 404 });
   return new Response(svg, {
     headers: {
       ...CARD_HEADERS,
-      "x-solar-source": data.source || "live",
-      "x-solar-generated": data.generatedAt || "",
+      "x-solar-source": source,
+      "x-solar-generated": generatedAt,
     },
   });
 }
@@ -185,7 +203,7 @@ function page(tier) {
 <main>
   <p class="eyebrow">Live from GitHub</p>
   <h1>Solar System</h1>
-  <p>These cards are drawn on request from GitHub data — repositories, languages, stars and the last 26 weeks of contributions. The orbits move, the stars breathe and the heatmap arrives as a wave: all inside the SVG.</p>
+  <p>These cards are drawn on request from GitHub data — repositories, stars, contributions and profile. Language shares come from the last full read; everything else refreshes every ten minutes. The orbits move, the stars breathe and the heatmap arrives as a wave: all inside the SVG.</p>
   <div class="switch">
     <a href="/" ${phone ? "" : 'aria-current="page"'}>desktop</a>
     <a href="/?tier=phone" ${phone ? 'aria-current="page"' : ""}>phone</a>
@@ -198,7 +216,7 @@ function page(tier) {
   </figure>`,
     )
     .join("")}
-  <footer>GET /card/&lt;hero|sun|moons|planets|orbit&gt;.svg — add ?tier=phone for the narrow cut.<br>Images re-render from a ten-minute read of GitHub; figures may lag a commit by a few minutes.</footer>
+  <footer>GET /card/&lt;hero|sun|moons|planets|orbit&gt;.svg — add ?tier=phone for the narrow cut.<br>Images re-render from a ten-minute read of GitHub; figures may lag a commit by a few minutes. Language shares refresh when the service is rebuilt.</footer>
 </main>
 </body>
 </html>`;

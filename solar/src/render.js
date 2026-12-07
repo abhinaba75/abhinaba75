@@ -19,7 +19,7 @@ const C = {
   body: "#C3CBE0",
   soft: "#C9D2E6",
   muted: "#7884A4",
-  dim: "#6B7797",
+  dim: "#737F9F",
   gold: "#E8C07D",
   border: "#242B49",
   panel: "#0C1325",
@@ -100,8 +100,6 @@ function wrap(text, maxWidth, size, weight = 400, maxLines = Infinity, mono = fa
 
 // Text is drawn as glyph outlines: GitHub's image proxy sets font-src 'none',
 // so even a data-URI @font-face is blocked there. Paths keep the artwork exact.
-let usedGlyphs = new Set();
-
 function glyphKey(weight, mono) {
   if (mono) return "m4";
   if (weight >= 750) return "i8";
@@ -132,7 +130,6 @@ function text(x, y, value, options = {}) {
   for (const char of chars) {
     const code = char.codePointAt(0);
     if (GLYPHS[key][code]) {
-      usedGlyphs.add(`${key}:${code}`);
       uses.push(
         `<use href="#${glyphId(key, code)}" transform="translate(${round(pen)} ${round(y)}) scale(${size})"/>`,
       );
@@ -142,13 +139,18 @@ function text(x, y, value, options = {}) {
   return `<g fill="${fill}"${opacity !== 1 ? ` opacity="${opacity}"` : ""}>${uses.join("")}</g>`;
 }
 
-function glyphDefs() {
-  return [...usedGlyphs]
-    .map((entry) => {
-      const [key, code] = entry.split(":");
-      return `<path id="${glyphId(key, Number(code))}" d="${GLYPHS[key][code]}"/>`;
-    })
-    .join("");
+// One outline per glyph the body actually references, in first-use order.
+function glyphDefs(body) {
+  const seen = new Set();
+  let out = "";
+  for (const match of body.matchAll(/<use href="#(g-(?:i[4678]|m4)-[0-9a-f]+)"/g)) {
+    const id = match[1];
+    if (seen.has(id)) continue;
+    seen.add(id);
+    const [, key, code] = /^g-(i[4678]|m4)-([0-9a-f]+)$/.exec(id);
+    out += `<path id="${id}" d="${GLYPHS[key][parseInt(code, 16)]}"/>`;
+  }
+  return out;
 }
 
 const round = (value) => Math.round(value * 100) / 100;
@@ -290,7 +292,7 @@ function doc({ w, h, title, defs = "", body }) {
   <stop offset="0" stop-color="#5B8DEF" stop-opacity=".12"/><stop offset="1" stop-color="#5B8DEF" stop-opacity="0"/>
 </radialGradient>
 ${defs}
-${glyphDefs()}
+${glyphDefs(body)}
 </defs>
 <style><![CDATA[${CSS}]]></style>
 <rect width="${w}" height="${h}" fill="url(#bg)"/>
@@ -324,17 +326,25 @@ function sectionLabel(x, y, label, tier, extra = "") {
   }) + extra;
 }
 
-function headerLive(w, pad, y, now, tier) {
-  const stamp = `${String(now.getUTCHours()).padStart(2, "0")}:${String(now.getUTCMinutes()).padStart(2, "0")} UTC`;
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+// Only a read that just succeeded is called live: a stale row or the bundled
+// snapshot says so instead, with the date it was taken.
+function headerLive(w, pad, y, now, tier, source) {
+  const live = !source || source === "live";
+  const stale = source === "stale";
+  const time = `${String(now.getUTCHours()).padStart(2, "0")}:${String(now.getUTCMinutes()).padStart(2, "0")} UTC`;
+  const date = `${MONTHS[now.getUTCMonth()]} ${now.getUTCDate()}`;
+  const state = live ? "LIVE" : stale ? "LAST READ" : "SNAPSHOT";
   const desk = tier.w > 900;
-  const label = desk ? `LIVE · ${stamp}` : "LIVE";
+  const label = desk ? `${state} · ${live || stale ? time : date}` : state;
   const spacing = 2.6;
   const width = measure(label, 16, 400, true) + label.length * spacing;
   const right = w - pad;
   const dotX = right - width - 14;
   return [
-    `<g class="ping" style="animation-delay:.2s"><circle cx="${dotX}" cy="${y - 5}" r="3.2" fill="${C.gold}"/></g>`,
-    circle(dotX, y - 5, 3, C.gold),
+    live ? `<g class="ping" style="animation-delay:.2s"><circle cx="${dotX}" cy="${y - 5}" r="3.2" fill="${C.gold}"/></g>` : "",
+    circle(dotX, y - 5, 3, live ? C.gold : C.muted),
     text(right, y, label, { size: 16, fill: desk ? C.dim : C.muted, spacing, mono: true, anchor: "end" }),
   ].join("");
 }
@@ -431,7 +441,7 @@ function heroCard(data, tier, avatarUrl) {
       spacing: 2.6,
       mono: true,
     }),
-    headerLive(w, pad, tier.headerY, now, tier),
+    headerLive(w, pad, tier.headerY, now, tier, data.source),
     planets,
     footer(w, h, pad, tier, tier.w > 900 ? "planets = languages · moons = repositories" : "planets = languages"),
   ].join("");
@@ -765,10 +775,5 @@ export function renderCard(name, data, tierName = "desk", avatarUrl = "") {
   const tier = TIER[tierName] || TIER.desk;
   const draw = CARDS[name];
   if (!draw) return null;
-  usedGlyphs = new Set();
   return draw(data, tier, avatarUrl);
-}
-
-export function renderAll(data, tierName, avatarUrl) {
-  return CARD_NAMES.map((name) => renderCard(name, data, tierName, avatarUrl));
 }

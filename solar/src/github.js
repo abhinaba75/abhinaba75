@@ -57,6 +57,7 @@ async function html(url) {
 }
 
 function cleanRepoName(name) {
+  // Not a project to feature on the moons card.
   return name.toLowerCase().startsWith("allmyreposareprivate") ? null : name;
 }
 
@@ -81,37 +82,26 @@ function pickProjects(repos) {
     }));
 }
 
-function percentages(entries, total) {
-  const raw = entries.map((e) => (e.bytes / total) * 100);
-  const out = raw.map(Math.floor);
-  const left = 100 - out.reduce((a, b) => a + b, 0);
-  const order = raw
-    .map((value, i) => [value - Math.floor(value), i])
-    .sort((a, b) => b[0] - a[0]);
-  for (let i = 0; i < left; i++) out[order[i % order.length][1]]++;
-  return out;
-}
-
 function languageRows(totals) {
-  const entries = [...totals.entries()]
+  const all = [...totals.entries()]
     .map(([name, bytes]) => ({ name, bytes }))
     .filter((e) => e.bytes > 0)
-    .sort((a, b) => b.bytes - a.bytes)
-    .slice(0, 5);
-  const total = entries.reduce((a, b) => a + b.bytes, 0);
+    .sort((a, b) => b.bytes - a.bytes);
+  // Each share is of every repository's bytes, not of the five biggest, so a
+  // sixth language cannot inflate the rows that fit on the card.
+  const total = all.reduce((a, b) => a + b.bytes, 0);
   if (!total) throw new Error("no language bytes");
-  const pcts = percentages(entries, total);
-  return entries.map((e, i) => ({ ...e, pct: pcts[i] }));
+  return all.slice(0, 5).map((e) => ({ ...e, pct: Math.round((e.bytes / total) * 100) }));
 }
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-export function dayLabel(iso) {
+function dayLabel(iso) {
   const d = new Date(`${iso}T00:00:00Z`);
   return `${MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}`;
 }
 
-export function rangeLabel(start, end) {
+function rangeLabel(start, end) {
   const b = new Date(`${end}T00:00:00Z`);
   return `${dayLabel(start)} — ${dayLabel(end)}, ${b.getUTCFullYear()}`;
 }

@@ -1,0 +1,17 @@
+{
+  "name": "solar-system-cards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Live, animated SVG cards for the abhinaba75 profile README.",
+  "scripts": {
+    "build": "esbuild src/worker.js --bundle --format=esm --target=es2022 --outfile=dist/worker.js",
+    "dev": "npm run build && node src/dev.js",
+    "snapshot": "node scripts/build-snapshot.mjs",
+    "check": "node scripts/check-svgs.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "wrangler": "^4.0.0"
+  }
+}

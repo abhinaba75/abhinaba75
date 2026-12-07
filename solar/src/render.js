@@ -2,7 +2,7 @@
 // Everything is shaped and wrapped here because an <img> can't run a script:
 // no layout engine, no external files, no fonts to install.
 
-import { INTER, MONO } from "./fonts.js";
+import { GLYPHS } from "./glyphs.js";
 import { ICONS } from "./icons.js";
 import { INTER_W400, INTER_W700 } from "./metrics.js";
 import {
@@ -11,6 +11,7 @@ import {
   FALLBACK_LANGUAGE,
   SITE,
   SCHOOL,
+  USER,
 } from "./config.js";
 
 const C = {
@@ -97,6 +98,20 @@ function wrap(text, maxWidth, size, weight = 400, maxLines = Infinity, mono = fa
   return lines;
 }
 
+// Text is drawn as glyph outlines: GitHub's image proxy sets font-src 'none',
+// so even a data-URI @font-face is blocked there. Paths keep the artwork exact.
+let usedGlyphs = new Set();
+
+function glyphKey(weight, mono) {
+  if (mono) return "m4";
+  if (weight >= 750) return "i8";
+  if (weight >= 650) return "i7";
+  if (weight >= 550) return "i6";
+  return "i4";
+}
+
+const glyphId = (key, code) => `g-${key}-${code.toString(16)}`;
+
 function text(x, y, value, options = {}) {
   const {
     size = 16,
@@ -107,20 +122,33 @@ function text(x, y, value, options = {}) {
     mono = false,
     opacity = 1,
   } = options;
-  const attrs = [
-    `x="${round(x)}"`,
-    `y="${round(y)}"`,
-    `font-size="${size}"`,
-    weight !== 400 ? `font-weight="${weight}"` : "",
-    `fill="${fill}"`,
-    anchor !== "start" ? `text-anchor="${anchor}"` : "",
-    spacing ? `letter-spacing="${spacing}"` : "",
-    opacity !== 1 ? `opacity="${opacity}"` : "",
-    mono ? 'class="mono"' : "",
-  ]
-    .filter(Boolean)
-    .join(" ");
-  return `<text ${attrs}>${esc(value)}</text>`;
+  const key = glyphKey(weight, mono);
+  const chars = [...value];
+  let width = 0;
+  for (const char of chars) width += measure(char, size, weight, mono) + spacing;
+  if (width) width -= spacing;
+  let pen = anchor === "end" ? x - width : anchor === "middle" ? x - width / 2 : x;
+  const uses = [];
+  for (const char of chars) {
+    const code = char.codePointAt(0);
+    if (GLYPHS[key][code]) {
+      usedGlyphs.add(`${key}:${code}`);
+      uses.push(
+        `<use href="#${glyphId(key, code)}" transform="translate(${round(pen)} ${round(y)}) scale(${size})"/>`,
+      );
+    }
+    pen += measure(char, size, weight, mono) + spacing;
+  }
+  return `<g fill="${fill}"${opacity !== 1 ? ` opacity="${opacity}"` : ""}>${uses.join("")}</g>`;
+}
+
+function glyphDefs() {
+  return [...usedGlyphs]
+    .map((entry) => {
+      const [key, code] = entry.split(":");
+      return `<path id="${glyphId(key, Number(code))}" d="${GLYPHS[key][code]}"/>`;
+    })
+    .join("");
 }
 
 const round = (value) => Math.round(value * 100) / 100;
@@ -222,10 +250,6 @@ function orbitalGlyph(cx, cy, size, color) {
 /* ---------- document ---------- */
 
 const CSS = `
-@font-face{font-family:"Inter";src:url(data:font/woff2;base64,${INTER}) format("woff2");font-weight:100 900;font-style:normal;font-display:block}
-@font-face{font-family:"JetBrains Mono";src:url(data:font/woff2;base64,${MONO}) format("woff2");font-weight:100 800;font-style:normal;font-display:block}
-text{font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .tw{animation:tw 8s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:.13}50%{opacity:.85}}
 .spin{transform-origin:0 0;animation:spin 90s linear infinite}
@@ -262,10 +286,11 @@ function doc({ w, h, title, defs = "", body }) {
   <stop offset=".55" stop-color="#E8C07D" stop-opacity=".05"/>
   <stop offset="1" stop-color="#E8C07D" stop-opacity="0"/>
 </radialGradient>
-<radialGradient id="cool" cx=".5" cy=".5" r=".5">
+    <radialGradient id="cool" cx=".5" cy=".5" r=".5">
   <stop offset="0" stop-color="#5B8DEF" stop-opacity=".12"/><stop offset="1" stop-color="#5B8DEF" stop-opacity="0"/>
 </radialGradient>
 ${defs}
+${glyphDefs()}
 </defs>
 <style><![CDATA[${CSS}]]></style>
 <rect width="${w}" height="${h}" fill="url(#bg)"/>
@@ -388,7 +413,7 @@ function heroCard(data, tier, avatarUrl) {
     })
     .join("");
 
-  const login = `@${clean(data.profile.login).toUpperCase()}`;
+  const login = `@${clean(data.profile.login || USER).toUpperCase()}`;
   const labelWidth = measure("SOLAR SYSTEM", tier.label.size, 400, true) + 12 * tier.label.ls;
   const dotX = pad + labelWidth + 10;
 
@@ -740,6 +765,7 @@ export function renderCard(name, data, tierName = "desk", avatarUrl = "") {
   const tier = TIER[tierName] || TIER.desk;
   const draw = CARDS[name];
   if (!draw) return null;
+  usedGlyphs = new Set();
   return draw(data, tier, avatarUrl);
 }
 

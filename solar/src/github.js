@@ -209,6 +209,7 @@ function parseProfile(source) {
   if (!name) throw new Error("profile name not found");
   return {
     name: plainText(name[1]),
+    login: USER,
     location: location ? plainText(location[1]) : SNAPSHOT.profile.location,
     publicRepos: repos ? Number(repos[1]) : SNAPSHOT.profile.publicRepos,
   };
@@ -306,6 +307,7 @@ export async function fetchLiveApi(token) {
   return compose({
     profile: {
       name: profile.name || profile.login,
+      login: profile.login,
       location: profile.location || "India",
       publicRepos: profile.public_repos | 0,
     },

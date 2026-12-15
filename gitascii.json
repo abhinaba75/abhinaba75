@@ -45645,7 +45645,7 @@
           },
           {
             "id": "ex14-4",
-            "name": "Charizard δ",
+            "name": "Charizard \u03b4",
             "image": "https://assets.tcgdex.net/en/ex/ex14/4/low.png"
           },
           {
@@ -45736,11 +45736,11 @@
         "charset": "default",
         "customCharset": "",
         "asciiLines": [
-          " ▄████▄  ███████▄ ██    ██ ████████ ██    ██  ▄████▄  ███████▄  ▄████▄ ",
-          "██    ██ ██    ██ ██    ██    ██    ███   ██ ██    ██ ██    ██ ██    ██",
-          "████████ ███████▀ ████████    ██    ██▀█  ██ ████████ ███████▀ ████████",
-          "██    ██ ██    ██ ██    ██    ██    ██ ▀█ ██ ██    ██ ██    ██ ██    ██",
-          "██    ██ ███████▀ ██    ██ ████████ ██   ███ ██    ██ ███████▀ ██    ██"
+          " \u2584\u2588\u2588\u2588\u2588\u2584  \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2584 \u2588\u2588    \u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588    \u2588\u2588  \u2584\u2588\u2588\u2588\u2588\u2584  \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2584  \u2584\u2588\u2588\u2588\u2588\u2584 ",
+          "\u2588\u2588    \u2588\u2588 \u2588\u2588    \u2588\u2588 \u2588\u2588    \u2588\u2588    \u2588\u2588    \u2588\u2588\u2588   \u2588\u2588 \u2588\u2588    \u2588\u2588 \u2588\u2588    \u2588\u2588 \u2588\u2588    \u2588\u2588",
+          "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2580 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588    \u2588\u2588    \u2588\u2588\u2580\u2588  \u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2580 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+          "\u2588\u2588    \u2588\u2588 \u2588\u2588    \u2588\u2588 \u2588\u2588    \u2588\u2588    \u2588\u2588    \u2588\u2588 \u2580\u2588 \u2588\u2588 \u2588\u2588    \u2588\u2588 \u2588\u2588    \u2588\u2588 \u2588\u2588    \u2588\u2588",
+          "\u2588\u2588    \u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2580 \u2588\u2588    \u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588   \u2588\u2588\u2588 \u2588\u2588    \u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2580 \u2588\u2588    \u2588\u2588"
         ]
       },
       "locked": false,
@@ -45879,9 +45879,9 @@
         "animationType": "zoom-in",
         "animationPreviewKey": 1,
         "card1Icon": "brain",
-        "card1GifUrl": "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGNxYjZmNXh3bnJ5M3lqdm1mcno3cjhqdW9hdjlnNG5qdGt0ZjYzcyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/uaallGP1iGEo4bKLwX/giphy.gifhttps://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZW95cTRnOXM1dTc1YTFwNjRkcGNkN2RqYjdhdTB3NTc3NDFiNjFxYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/h58dtf5vTpjulO4M5o/giphy.gif",
-        "card2GifUrl": "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGNxYjZmNXh3bnJ5M3lqdm1mcno3cjhqdW9hdjlnNG5qdGt0ZjYzcyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/FV2XKAxdqJ8UKAAd2V/giphy.gif",
-        "leftGifUrl": "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTVwdXowMzhobzljYnVjNGhiOG5kem8zZ2NqejlvZmViajhvNTllbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tdqdc71dYWHyaU4E1f/giphy.gif",
+        "card1GifUrl": "https://media.giphy.com/media/uaallGP1iGEo4bKLwX/100w.gif",
+        "card2GifUrl": "https://media.giphy.com/media/FV2XKAxdqJ8UKAAd2V/100w.gif",
+        "leftGifUrl": "https://media.giphy.com/media/tdqdc71dYWHyaU4E1f/100w.gif",
         "aboutTag": "",
         "titleLine2": "that matter",
         "terminalText": "> open to collaborations hi@itsabhinaba.in"

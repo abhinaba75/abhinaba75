@@ -46017,25 +46017,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 20
-    },
-    {
-      "instanceId": "widget_16dad432-2426-423a-8a1a-803ef7681964",
-      "widgetId": "minecraft-death-screen",
-      "name": "Minecraft-death-screen Widget",
-      "position": {
-        "x": 0,
-        "y": 4270
-      },
-      "size": {
-        "width": 800,
-        "height": 400
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 20
-    }
-  ],
+    }],
   "globalStyles": {
     "backgroundColor": "#000000",
     "textColor": "#e5e5e5",

@@ -1,5 +1,5 @@
 
-<svg width="800" height="4686" viewBox="0 0 800 4686" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="4278" viewBox="0 0 800 4278" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -29,7 +29,7 @@
     }
   </style>
 
-  <rect class="gitascii-canvas-bg" width="800" height="4686" fill="#0d1117" rx="4" />
+  <rect class="gitascii-canvas-bg" width="800" height="4278" fill="#0d1117" rx="4" />
 
   
     <g transform="translate(0, 0)" id="widget-widget_1796662245841_0">
@@ -899,7 +899,7 @@
 <text x="12" y="154" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">.........................</tspan><tspan fill="#c9d1d9"> github.com/abhinaba75</tspan></text>
 <text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">──────────────────────────────────────────</tspan></text>
 <text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#79c0ff"> 10</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 2</tspan></text>
-<text x="12" y="216" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">..........</tspan><tspan fill="#79c0ff"> 2,364</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 3</tspan></text>
+<text x="12" y="216" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">..........</tspan><tspan fill="#79c0ff"> 2,446</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 3</tspan></text>
   
     </g>
   
@@ -1145,7 +1145,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#e5e5e5">0               </tspan><tspan fill="#3fb950">158</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#e5e5e5">0               </tspan><tspan fill="#3fb950">163</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1176,7 +1176,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#e5e5e5">0               </tspan><tspan fill="#3fb950">315</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#e5e5e5">0               </tspan><tspan fill="#3fb950">326</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1207,7 +1207,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#3fb950">473</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#3fb950">489</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1238,7 +1238,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#3fb950">630</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#3fb950">652</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1269,7 +1269,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#3fb950">788</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#3fb950">815</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1300,7 +1300,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">4               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#3fb950">946</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">4               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#3fb950">978</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1331,7 +1331,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">5               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#3fb950">1103</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">5               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#3fb950">1141</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1362,7 +1362,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">5               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#3fb950">1261</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">5               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#3fb950">1305</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 1</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1393,7 +1393,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">6               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#3fb950">1418</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">6               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#3fb950">1468</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 1</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1424,7 +1424,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">7               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#3fb950">1576</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">7               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#3fb950">1631</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 1</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1455,7 +1455,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">7               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#3fb950">1734</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">7               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#3fb950">1794</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 1</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1486,7 +1486,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">8               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#3fb950">1891</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">8               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#3fb950">1957</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 2</tspan>    <tspan fill="#8b949e"> ⑂ 1</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1517,7 +1517,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">9               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#3fb950">2049</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">9               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#3fb950">2120</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 2</tspan>    <tspan fill="#8b949e"> ⑂ 1</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1548,7 +1548,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">9               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#3fb950">2206</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">9               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#3fb950">2283</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 2</tspan>    <tspan fill="#8b949e"> ⑂ 1</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -1579,7 +1579,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">10              </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#3fb950">2364</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">10              </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#3fb950">2446</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">abhinaba75                                   </tspan> <tspan fill="#ffbd2e">★ 2</tspan>    <tspan fill="#8b949e"> ⑂ 1</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -2321,7 +2321,7 @@
 <rect class="c-widget_3bed5486-28fc-4a87-82f2-9baee98d465b" style="animation-delay:0.981s" x="747.3030303030303" y="63.371212121212125" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#f87171"><title>2026-12-14: 106 contributions</title></rect>
 <rect class="c-widget_3bed5486-28fc-4a87-82f2-9baee98d465b" style="animation-delay:1.026s" x="747.3030303030303" y="76.74242424242425" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#ef4444"><title>2026-12-15: 46 contributions</title></rect>
 <rect class="c-widget_3bed5486-28fc-4a87-82f2-9baee98d465b" style="animation-delay:1.071s" x="747.3030303030303" y="90.11363636363636" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#450a0a"><title>2026-12-16: 4 contributions</title></rect>
-<rect class="c-widget_3bed5486-28fc-4a87-82f2-9baee98d465b" style="animation-delay:1.116s" x="747.3030303030303" y="103.48484848484848" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#450a0a"><title>2026-12-17: 4 contributions</title></rect>
+<rect class="c-widget_3bed5486-28fc-4a87-82f2-9baee98d465b" style="animation-delay:1.116s" x="747.3030303030303" y="103.48484848484848" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#f87171"><title>2026-12-17: 86 contributions</title></rect>
 <text x="640.4469696969697" y="158.2" fill="#7d8590" font-size="10" text-anchor="end">Less</text>
 <rect x="646.4469696969697" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#161b22"/>
 <rect x="659.8181818181819" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#450a0a"/>
@@ -2331,7 +2331,7 @@
 <rect x="713.3030303030304" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#f87171"/>
 <text x="758" y="158.2" fill="#7d8590" font-size="10" text-anchor="end">More</text>
 <line x1="0" y1="174.29545454545453" x2="780" y2="174.29545454545453" stroke="#000000" stroke-opacity="0.25"/>
-<text x="22" y="198.29545454545453" font-size="13" fill="#39d353"><tspan font-weight="700">2,364</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
+<text x="22" y="198.29545454545453" font-size="13" fill="#39d353"><tspan font-weight="700">2,446</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
 <text x="758" y="198.29545454545453" font-size="12" fill="#7d8590" text-anchor="end">Dec 14, 2025 &#8594; Dec 17, 2026</text>
 <text x="22" y="222.29545454545453" font-size="13" fill="#7d8590">current streak <tspan fill="#ffa657" font-weight="700">279 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#ffa657" font-weight="700">279 days</tspan></text>
 <text x="758" y="222.29545454545453" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">106</tspan> on Dec 14, 2026</text>
@@ -2789,7 +2789,7 @@
         width: 0px;
       }
       to {
-        width: 12.72px;
+        width: 12.68px;
       }
     }
     #Commits-rank-progress{
@@ -4011,110 +4011,6 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
 <text x="0.00 7.20 14.40 21.60 28.80 36.00 43.20 50.40 57.60 64.80 72.00 79.20 86.40 93.60 100.80 108.00 115.20 122.40 129.60 136.80 144.00 151.20 158.40 165.60 172.80 180.00 187.20 194.40 201.60 208.80 216.00 223.20 230.40 237.60 244.80 252.00 259.20 266.40 273.60 280.80 288.00 295.20 302.40 309.60 316.80 324.00 331.20 338.40 345.60 352.80 360.00 367.20 374.40 381.60 388.80 396.00 403.20 410.40 417.60 424.80 432.00 439.20 446.40 453.60 460.80 468.00 475.20 482.40 489.60 496.80 504.00 511.20 518.40 525.60 532.80 540.00 547.20 554.40 561.60 568.80 576.00 583.20 590.40 597.60 604.80 612.00 619.20 626.40 633.60 640.80 648.00 655.20 662.40 669.60 676.80 684.00 691.20 698.40 705.60 712.80 720.00 727.20 734.40 741.60 748.80 756.00 763.20 770.40 777.60 784.80 792.00 799.20 806.40 813.60 820.80 828.00 835.20 842.40 849.60 856.80 864.00 871.20 878.40 885.60 892.80 900.00 907.20 914.40 921.60 928.80 936.00 943.20 950.40 957.60 964.80 972.00 979.20 986.40 993.60 1000.80 1008.00 1015.20 1022.40 1029.60 1036.80 1044.00 1051.20 1058.40 1065.60 1072.80 1080.00 1087.20 1094.40 1101.60 1108.80 1116.00 1123.20 1130.40 1137.60 1144.80 1152.00 1159.20 1166.40 1173.60 1180.80 1188.00 1195.20 1202.40 1209.60 1216.80 1224.00 1231.20 1238.40 1245.60 1252.80 1260.00 1267.20 1274.40 1281.60 1288.80 1296.00 1303.20 1310.40 1317.60 1324.80 1332.00 1339.20 1346.40 1353.60 1360.80 1368.00 1375.20 1382.40 1389.60 1396.80 1404.00 1411.20 1418.40 1425.60 1432.80 1440.00 1447.20 1454.40 1461.60 1468.80 1476.00 1483.20 1490.40 1497.60 1504.80 1512.00 1519.20 1526.40 1533.60 1540.80 1548.00 1555.20 1562.40 1569.60 1576.80 1584.00 1591.20 1598.40 1605.60 1612.80 1620.00 1627.20 1634.40 1641.60 1648.80 1656.00 1663.20 1670.40 1677.60 1684.80 1692.00 1699.20 1706.40 1713.60 1720.80 1728.00 1735.20 1742.40 1749.60 1756.80 1764.00 1771.20 1778.40 1785.60 1792.80 1800.00 1807.20 1814.40 1821.60 1828.80 1836.00 1843.20 1850.40 1857.60 1864.80 1872.00 1879.20 1886.40 1893.60 1900.80 1908.00 1915.20 1922.40 1929.60 1936.80 1944.00 1951.20 1958.40 1965.60 1972.80 1980.00 1987.20 1994.40 2001.60 2008.80 2016.00 2023.20 2030.40 2037.60 2044.80 2052.00 2059.20 2066.40 2073.60 2080.80 2088.00 2095.20 2102.40 2109.60 2116.80 2124.00 2131.20 2138.40 2145.60 2152.80 2160.00 2167.20 2174.40 2181.60 2188.80 2196.00 2203.20 2210.40 2217.60 2224.80 2232.00 2239.20 2246.40 2253.60 2260.80 2268.00 2275.20 2282.40 2289.60 2296.80 2304.00 2311.20 2318.40 2325.60 2332.80 2340.00 2347.20 2354.40 2361.60 2368.80 2376.00 2383.20 2390.40 2397.60 2404.80 2412.00 2419.20 2426.40 2433.60 2440.80 2448.00 2455.20 2462.40 2469.60 2476.80 2484.00 2491.20 2498.40 2505.60 2512.80 2520.00 2527.20 2534.40 2541.60 2548.80 2556.00 2563.20 2570.40 2577.60 2584.80 2592.00 2599.20 2606.40 2613.60 2620.80 2628.00 2635.20 2642.40 2649.60 2656.80 2664.00 2671.20 2678.40 2685.60 2692.80 2700.00 2707.20 2714.40 2721.60 2728.80 2736.00 2743.20 2750.40 2757.60 2764.80 2772.00 2779.20 2786.40 2793.60 2800.80 2808.00 2815.20 2822.40 2829.60 2836.80 2844.00 2851.20 2858.40 2865.60 2872.80 2880.00 2887.20 2894.40 2901.60 2908.80 2916.00 2923.20 2930.40 2937.60 2944.80 2952.00 2959.20 2966.40 2973.60 2980.80 2988.00 2995.20 3002.40 3009.60 3016.80 3024.00 3031.20 3038.40 3045.60 3052.80 3060.00 3067.20 3074.40 3081.60 3088.80 3096.00 3103.20 3110.40 3117.60 3124.80 3132.00 3139.20 3146.40 3153.60 3160.80 3168.00 3175.20 3182.40 3189.60 3196.80 3204.00 3211.20 3218.40 3225.60 3232.80 3240.00 3247.20 3254.40 3261.60 3268.80 3276.00 3283.20 3290.40 3297.60 3304.80 3312.00 3319.20 3326.40 3333.60 3340.80 3348.00 3355.20 3362.40 3369.60 3376.80 3384.00 3391.20 3398.40 3405.60 3412.80 3420.00 3427.20 3434.40 3441.60 3448.80 3456.00" y="41.04" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="12" fill="#ff00ff" xml:space="preserve">   9A         BC DE F0 12345678    9A       BC    DEF012        3456789A BC    DE F0 12 34 56789ABC DEF0  12 34       56789A         BCDEF0     12    34 56 78 9ABCDEF0 12       345678        9A BC DE F0123456    78          9ABCDE  F0    12      34       56    78 9A BC DE F0123456 78       9ABCDE      F0         12 34 56 789ABCDE F01234   5678  9A         BC       DE     F01234       56789ABC DEF012      34    56 78 9A BCDEF0   123456   789A  BC      DE    F0  123456     789  </text>
 <text x="0.00 7.20 14.40 21.60 28.80 36.00 43.20 50.40 57.60 64.80 72.00 79.20 86.40 93.60 100.80 108.00 115.20 122.40 129.60 136.80 144.00 151.20 158.40 165.60 172.80 180.00 187.20 194.40 201.60 208.80 216.00 223.20 230.40 237.60 244.80 252.00 259.20 266.40 273.60 280.80 288.00 295.20 302.40 309.60 316.80 324.00 331.20 338.40 345.60 352.80 360.00 367.20 374.40 381.60 388.80 396.00 403.20 410.40 417.60 424.80 432.00 439.20 446.40 453.60 460.80 468.00 475.20 482.40 489.60 496.80 504.00 511.20 518.40 525.60 532.80 540.00 547.20 554.40 561.60 568.80 576.00 583.20 590.40 597.60 604.80 612.00 619.20 626.40 633.60 640.80 648.00 655.20 662.40 669.60 676.80 684.00 691.20 698.40 705.60 712.80 720.00 727.20 734.40 741.60 748.80 756.00 763.20 770.40 777.60 784.80 792.00 799.20 806.40 813.60 820.80 828.00 835.20 842.40 849.60 856.80 864.00 871.20 878.40 885.60 892.80 900.00 907.20 914.40 921.60 928.80 936.00 943.20 950.40 957.60 964.80 972.00 979.20 986.40 993.60 1000.80 1008.00 1015.20 1022.40 1029.60 1036.80 1044.00 1051.20 1058.40 1065.60 1072.80 1080.00 1087.20 1094.40 1101.60 1108.80 1116.00 1123.20 1130.40 1137.60 1144.80 1152.00 1159.20 1166.40 1173.60 1180.80 1188.00 1195.20 1202.40 1209.60 1216.80 1224.00 1231.20 1238.40 1245.60 1252.80 1260.00 1267.20 1274.40 1281.60 1288.80 1296.00 1303.20 1310.40 1317.60 1324.80 1332.00 1339.20 1346.40 1353.60 1360.80 1368.00 1375.20 1382.40 1389.60 1396.80 1404.00 1411.20 1418.40 1425.60 1432.80 1440.00 1447.20 1454.40 1461.60 1468.80 1476.00 1483.20 1490.40 1497.60 1504.80 1512.00 1519.20 1526.40 1533.60 1540.80 1548.00 1555.20 1562.40 1569.60 1576.80 1584.00 1591.20 1598.40 1605.60 1612.80 1620.00 1627.20 1634.40 1641.60 1648.80 1656.00 1663.20 1670.40 1677.60 1684.80 1692.00 1699.20 1706.40 1713.60 1720.80 1728.00 1735.20 1742.40 1749.60 1756.80 1764.00 1771.20 1778.40 1785.60 1792.80 1800.00 1807.20 1814.40 1821.60 1828.80 1836.00 1843.20 1850.40 1857.60 1864.80 1872.00 1879.20 1886.40 1893.60 1900.80 1908.00 1915.20 1922.40 1929.60 1936.80 1944.00 1951.20 1958.40 1965.60 1972.80 1980.00 1987.20 1994.40 2001.60 2008.80 2016.00 2023.20 2030.40 2037.60 2044.80 2052.00 2059.20 2066.40 2073.60 2080.80 2088.00 2095.20 2102.40 2109.60 2116.80 2124.00 2131.20 2138.40 2145.60 2152.80 2160.00 2167.20 2174.40 2181.60 2188.80 2196.00 2203.20 2210.40 2217.60 2224.80 2232.00 2239.20 2246.40 2253.60 2260.80 2268.00 2275.20 2282.40 2289.60 2296.80 2304.00 2311.20 2318.40 2325.60 2332.80 2340.00 2347.20 2354.40 2361.60 2368.80 2376.00 2383.20 2390.40 2397.60 2404.80 2412.00 2419.20 2426.40 2433.60 2440.80 2448.00 2455.20 2462.40 2469.60 2476.80 2484.00 2491.20 2498.40 2505.60 2512.80 2520.00 2527.20 2534.40 2541.60 2548.80 2556.00 2563.20 2570.40 2577.60 2584.80 2592.00 2599.20 2606.40 2613.60 2620.80 2628.00 2635.20 2642.40 2649.60 2656.80 2664.00 2671.20 2678.40 2685.60 2692.80 2700.00 2707.20 2714.40 2721.60 2728.80 2736.00 2743.20 2750.40 2757.60 2764.80 2772.00 2779.20 2786.40 2793.60 2800.80 2808.00 2815.20 2822.40 2829.60 2836.80 2844.00 2851.20 2858.40 2865.60 2872.80 2880.00 2887.20 2894.40 2901.60 2908.80 2916.00 2923.20 2930.40 2937.60 2944.80 2952.00 2959.20 2966.40 2973.60 2980.80 2988.00 2995.20 3002.40 3009.60 3016.80 3024.00 3031.20 3038.40 3045.60 3052.80 3060.00 3067.20 3074.40 3081.60 3088.80 3096.00 3103.20 3110.40 3117.60 3124.80 3132.00 3139.20 3146.40 3153.60 3160.80 3168.00 3175.20 3182.40 3189.60 3196.80 3204.00 3211.20 3218.40 3225.60 3232.80 3240.00 3247.20 3254.40 3261.60 3268.80 3276.00 3283.20 3290.40 3297.60 3304.80 3312.00 3319.20 3326.40 3333.60 3340.80 3348.00 3355.20 3362.40 3369.60 3376.80 3384.00 3391.20 3398.40 3405.60 3412.80 3420.00 3427.20 3434.40 3441.60 3448.80 3456.00" y="55.44" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="12" fill="#ff00ff" xml:space="preserve">   AB         CDEF0123 45  6789    AB       CD    EF            01  2345 67    89 AB    CD EF    01 23 45 67 89    AB CD                  EF    01    23    45 67       89       AB            CDEF0123 45    67    89               AB CD    EF      01    23 45    67 89    AB CD       EF       01        234567       89ABCDEF 01    23 45       67 89 AB         CD       EF          01      23    45 67          89    ABCDEF01 23       45       67 89 AB      CD    EF       01         </text>
 <text x="0.00 7.20 14.40 21.60 28.80 36.00 43.20 50.40 57.60 64.80 72.00 79.20 86.40 93.60 100.80 108.00 115.20 122.40 129.60 136.80 144.00 151.20 158.40 165.60 172.80 180.00 187.20 194.40 201.60 208.80 216.00 223.20 230.40 237.60 244.80 252.00 259.20 266.40 273.60 280.80 288.00 295.20 302.40 309.60 316.80 324.00 331.20 338.40 345.60 352.80 360.00 367.20 374.40 381.60 388.80 396.00 403.20 410.40 417.60 424.80 432.00 439.20 446.40 453.60 460.80 468.00 475.20 482.40 489.60 496.80 504.00 511.20 518.40 525.60 532.80 540.00 547.20 554.40 561.60 568.80 576.00 583.20 590.40 597.60 604.80 612.00 619.20 626.40 633.60 640.80 648.00 655.20 662.40 669.60 676.80 684.00 691.20 698.40 705.60 712.80 720.00 727.20 734.40 741.60 748.80 756.00 763.20 770.40 777.60 784.80 792.00 799.20 806.40 813.60 820.80 828.00 835.20 842.40 849.60 856.80 864.00 871.20 878.40 885.60 892.80 900.00 907.20 914.40 921.60 928.80 936.00 943.20 950.40 957.60 964.80 972.00 979.20 986.40 993.60 1000.80 1008.00 1015.20 1022.40 1029.60 1036.80 1044.00 1051.20 1058.40 1065.60 1072.80 1080.00 1087.20 1094.40 1101.60 1108.80 1116.00 1123.20 1130.40 1137.60 1144.80 1152.00 1159.20 1166.40 1173.60 1180.80 1188.00 1195.20 1202.40 1209.60 1216.80 1224.00 1231.20 1238.40 1245.60 1252.80 1260.00 1267.20 1274.40 1281.60 1288.80 1296.00 1303.20 1310.40 1317.60 1324.80 1332.00 1339.20 1346.40 1353.60 1360.80 1368.00 1375.20 1382.40 1389.60 1396.80 1404.00 1411.20 1418.40 1425.60 1432.80 1440.00 1447.20 1454.40 1461.60 1468.80 1476.00 1483.20 1490.40 1497.60 1504.80 1512.00 1519.20 1526.40 1533.60 1540.80 1548.00 1555.20 1562.40 1569.60 1576.80 1584.00 1591.20 1598.40 1605.60 1612.80 1620.00 1627.20 1634.40 1641.60 1648.80 1656.00 1663.20 1670.40 1677.60 1684.80 1692.00 1699.20 1706.40 1713.60 1720.80 1728.00 1735.20 1742.40 1749.60 1756.80 1764.00 1771.20 1778.40 1785.60 1792.80 1800.00 1807.20 1814.40 1821.60 1828.80 1836.00 1843.20 1850.40 1857.60 1864.80 1872.00 1879.20 1886.40 1893.60 1900.80 1908.00 1915.20 1922.40 1929.60 1936.80 1944.00 1951.20 1958.40 1965.60 1972.80 1980.00 1987.20 1994.40 2001.60 2008.80 2016.00 2023.20 2030.40 2037.60 2044.80 2052.00 2059.20 2066.40 2073.60 2080.80 2088.00 2095.20 2102.40 2109.60 2116.80 2124.00 2131.20 2138.40 2145.60 2152.80 2160.00 2167.20 2174.40 2181.60 2188.80 2196.00 2203.20 2210.40 2217.60 2224.80 2232.00 2239.20 2246.40 2253.60 2260.80 2268.00 2275.20 2282.40 2289.60 2296.80 2304.00 2311.20 2318.40 2325.60 2332.80 2340.00 2347.20 2354.40 2361.60 2368.80 2376.00 2383.20 2390.40 2397.60 2404.80 2412.00 2419.20 2426.40 2433.60 2440.80 2448.00 2455.20 2462.40 2469.60 2476.80 2484.00 2491.20 2498.40 2505.60 2512.80 2520.00 2527.20 2534.40 2541.60 2548.80 2556.00 2563.20 2570.40 2577.60 2584.80 2592.00 2599.20 2606.40 2613.60 2620.80 2628.00 2635.20 2642.40 2649.60 2656.80 2664.00 2671.20 2678.40 2685.60 2692.80 2700.00 2707.20 2714.40 2721.60 2728.80 2736.00 2743.20 2750.40 2757.60 2764.80 2772.00 2779.20 2786.40 2793.60 2800.80 2808.00 2815.20 2822.40 2829.60 2836.80 2844.00 2851.20 2858.40 2865.60 2872.80 2880.00 2887.20 2894.40 2901.60 2908.80 2916.00 2923.20 2930.40 2937.60 2944.80 2952.00 2959.20 2966.40 2973.60 2980.80 2988.00 2995.20 3002.40 3009.60 3016.80 3024.00 3031.20 3038.40 3045.60 3052.80 3060.00 3067.20 3074.40 3081.60 3088.80 3096.00 3103.20 3110.40 3117.60 3124.80 3132.00 3139.20 3146.40 3153.60 3160.80 3168.00 3175.20 3182.40 3189.60 3196.80 3204.00 3211.20 3218.40 3225.60 3232.80 3240.00 3247.20 3254.40 3261.60 3268.80 3276.00 3283.20 3290.40 3297.60 3304.80 3312.00 3319.20 3326.40 3333.60 3340.80 3348.00 3355.20 3362.40 3369.60 3376.80 3384.00 3391.20 3398.40 3405.60 3412.80 3420.00 3427.20 3434.40 3441.60 3448.80 3456.00" y="69.83999999999999" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="12" fill="#ff00ff" xml:space="preserve">23456789      AB    CD EF    01 23456789    AB    CDEF0123      45    67  89ABCD  EF    01 23    45 67   89A  BCDEF0  12345678      9ABCDEF  01234567 89    AB CD       EF012345 6789ABCD      EF    01 23    45    67         89ABCDE   F01234        56789A   BCDEF0  12    34 56       789ABCDE F0123456 78    9A      BC    DE F0    12 3456789A BC   DEF      01234567    89    ABCDEF0       12345678 9ABCDEF0    12    34    56 789ABCDE F0123456 78   9AB       CDEF01  2345678     9A   </text>
-    </svg>
-  
-  
-    </g>
-  
-
-    <g transform="translate(0, 4270)" id="widget-widget_16dad432-2426-423a-8a1a-803ef7681964">
-
-      
-      
-      
-      
-      
-    <svg id="widget_16dad432-2426-423a-8a1a-803ef7681964" width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <style>
-          #widget_16dad432-2426-423a-8a1a-803ef7681964 .mc-font {
-            font-family: 'Minecraft', 'Courier New', monospace, sans-serif;
-            font-smooth: never;
-            -webkit-font-smoothing: none;
-          }
-          #widget_16dad432-2426-423a-8a1a-803ef7681964 .death-title { fill: #ff0000; font-size: 32px; font-weight: bold; text-shadow: 2px 2px 0 #550000, 3px 3px 0 #000000; }
-          #widget_16dad432-2426-423a-8a1a-803ef7681964 .death-msg { fill: #ffffff; font-size: 11px; text-shadow: 1px 1px 0 #000000; }
-          #widget_16dad432-2426-423a-8a1a-803ef7681964 .score-text { fill: #ffffff; font-size: 12px; font-weight: bold; text-shadow: 1px 1px 0 #000000; }
-          #widget_16dad432-2426-423a-8a1a-803ef7681964 .btn-text { fill: #ffffff; font-size: 11px; font-weight: bold; text-shadow: 1px 1px 0 #222222; }
-        </style>
-        <radialGradient id="death-vignette-widget_16dad432-2426-423a-8a1a-803ef7681964" cx="50%" cy="50%" r="60%">
-          <stop offset="0%" stop-color="#4a0d0d" stop-opacity="0.85" />
-          <stop offset="100%" stop-color="#140202" stop-opacity="0.98" />
-        </radialGradient>
-      </defs>
-
-      <!-- Crimson Death Vignette Overlay -->
-      <rect width="800" height="400" fill="url(#death-vignette-widget_16dad432-2426-423a-8a1a-803ef7681964)" rx="2" />
-
-      <!-- CENTER: YOU DIED! TITLE -->
-      <g transform="translate(400, 54)">
-        <text class="mc-font death-title" x="0" y="0" text-anchor="middle">You Died!</text>
-      </g>
-
-      <!-- CAUSE OF DEATH STACK TRACE MESSAGE -->
-      <g transform="translate(400, 86)">
-        <text class="mc-font death-msg" x="0" y="0" text-anchor="middle">@abhinaba75 was slain by <tspan fill="#ffff55">Uncaught TypeError</tspan> in Production</text>
-        <text class="mc-font score-text" x="0" y="24" text-anchor="middle">Score: <tspan fill="#55ff55">23,740</tspan> (2364 Commits, 2 Stars)</text>
-      </g>
-
-      <!-- DROPPED ITEMS ON FLOOR (PIXEL ART) -->
-      <g transform="translate(340, 128)">
-        
-        <g transform="translate(2, 2)">
-          <line x1="3" y1="16" x2="13" y2="6" stroke="#4a2c0f" stroke-width="2.5" />
-          <path d="M6,3 Q14,1 17,6 Q15,11 12,13 Q12,8 9,6 Z" fill="#20a3a3" stroke="#0e4b4b" stroke-width="0.8" />
-          <path d="M7,4 Q13,3 15,7 Q14,10 12,11 Q11,7 9,5 Z" fill="#5bf2f2" />
-        </g>
-      
-        
-        <g transform="translate(38, 2)">
-          <rect x="2" y="2" width="14" height="15" rx="1" fill="#85361e" stroke="#220a04" stroke-width="1" />
-          <rect x="4" y="3" width="10" height="13" fill="#eae3d2" />
-          <rect x="8" y="1" width="2" height="16" fill="#c62828" />
-          <polygon points="2,2 6,2 2,6" fill="#f5bc00" />
-          <rect x="5" y="6" width="3" height="1" fill="#9c27b0" />
-        </g>
-      
-        
-        <g transform="translate(74, 2)">
-          <circle cx="9" cy="10" r="7" fill="#000000" />
-          <circle cx="9" cy="10" r="6" fill="#f5bc00" />
-          <path d="M5,7 Q9,4 13,7 Q14,13 9,15 Q4,13 5,7 Z" fill="#ffee55" />
-          <rect x="8" y="2" width="2" height="3" fill="#8b5a2b" />
-          <rect x="9" y="1" width="3" height="2" fill="#4d7e26" />
-        </g>
-      
-        
-        <g transform="translate(111, 3)">
-          <polygon points="7,1 12,4 12,11 7,14 2,11 2,4" fill="#00b341" stroke="#004d1a" stroke-width="0.8" />
-          <polygon points="7,3 10,5 10,9 7,12 4,9 4,5" fill="#55ff55" />
-          <rect x="5" y="5" width="2" height="2" fill="#ffffff" />
-        </g>
-      
-      </g>
-
-      <!-- 2 INTERACTIVE MINECRAFT STONE BUTTONS -->
-      <g transform="translate(210, 342)">
-        <!-- Button 1: Respawn (git reset --hard) -->
-        <g transform="translate(0, 0)">
-          <rect x="0" y="0" width="180" height="32" fill="#585858" />
-          <line x1="0" y1="0" x2="180" y2="0" stroke="#8b8b8b" stroke-width="2" />
-          <line x1="0" y1="0" x2="0" y2="32" stroke="#8b8b8b" stroke-width="2" />
-          <line x1="0" y1="32" x2="180" y2="32" stroke="#373737" stroke-width="2" />
-          <line x1="180" y1="0" x2="180" y2="32" stroke="#373737" stroke-width="2" />
-          <text class="mc-font btn-text" x="90" y="20" text-anchor="middle">Respawn (git reset)</text>
-        </g>
-
-        <!-- Button 2: Title Screen (Exit to Vim) -->
-        <g transform="translate(200, 0)">
-          <rect x="0" y="0" width="180" height="32" fill="#585858" />
-          <line x1="0" y1="0" x2="180" y2="0" stroke="#8b8b8b" stroke-width="2" />
-          <line x1="0" y1="0" x2="0" y2="32" stroke="#8b8b8b" stroke-width="2" />
-          <line x1="0" y1="32" x2="180" y2="32" stroke="#373737" stroke-width="2" />
-          <line x1="180" y1="0" x2="180" y2="32" stroke="#373737" stroke-width="2" />
-          <text class="mc-font btn-text" x="90" y="20" text-anchor="middle">Title Screen (Exit to Vim)</text>
-        </g>
-      </g>
     </svg>
   
   
